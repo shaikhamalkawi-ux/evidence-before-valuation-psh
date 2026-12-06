@@ -4,6 +4,8 @@
 
 ## Try the method
 
+**Application v0.2.0 (6 December 2026):** redesigned HTML interface with three planning examples, strict/minimax and present-value outputs, capped energy-budget upper bounds, four interactive evidence-review examples, evidence requests and local JSON/CSV/print reports. The original rational decision engine and scientific inputs are retained. See [the application guide](../docs/ECON_CERT_APPLICATION.md). The scientific Python scripts and data are unchanged.
+
 - [Interactive browser demonstrator (standalone HTML)](../docs/index.html). Download the raw HTML and open it locally in a modern browser. It uses exact rational arithmetic for the decision signs of finite decimal inputs. The Hatta stress uses the displayed rounded source inputs, not independently metered energy or an observed qualified-event rate. The synthetic case and review example are illustrative, not additional empirical observations.
 - Hosted GitHub Pages application: <https://shaikhamalkawi-ux.github.io/evidence-before-valuation-psh/>. The HTML is self-contained; no external services, keys, registration, or telemetry are needed. GitHub confirmed successful deployment on 6 December 2026 ([deployment record](https://github.com/shaikhamalkawi-ux/evidence-before-valuation-psh/actions/runs/47641387903)).
 - Quick checks (from repository root):
