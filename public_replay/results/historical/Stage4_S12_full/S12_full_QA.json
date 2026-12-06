@@ -1,0 +1,27 @@
+{
+  "scope": "Specified full cross-product reconstruction. Existing executed rows retained; all new paths use exact S12 engine. Original historical independent dual verifier, intermediate-count and predecessor ledger not claimed.",
+  "paths": 7000,
+  "new_paths": 5320,
+  "inherited_paths": 1680,
+  "answers": 28000,
+  "zero_precision_paths": 1400,
+  "reveal_count": 332105,
+  "mis_spec_workloads": 1120,
+  "mis_spec_counts": [
+    512,
+    33,
+    7
+  ],
+  "expected_mis_spec_counts": [
+    512,
+    33,
+    7
+  ],
+  "wrong_by_precision": {
+    "0.1": 0,
+    "1": 0,
+    "5": 2,
+    "10": 5
+  },
+  "status": "PASS"
+}

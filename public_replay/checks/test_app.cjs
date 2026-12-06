@@ -1,0 +1,9 @@
+const fs=require('fs'), vm=require('vm'), path=require('path'), assert=require('assert/strict');
+const source=fs.readFileSync(path.join(__dirname,'../../docs/index.html'),'utf8').match(/<script id="core">([\s\S]*?)<\/script>/)[1];
+const moduleStub={exports:{}};vm.runInNewContext(source,{module:moduleStub});const {calculate,presets,approx,cmp,parse,thresholdBounds}=moduleStub.exports;
+const ck=(a,b,tol=1e-6)=>assert.ok(Math.abs(a-b)<=tol,`${a} != ${b}`);
+let h=calculate(presets.hatta), s=calculate(presets.synthetic);
+ck(approx(h.strict),-3.4202,0.0002);ck(approx(h.frontier),54.636,.001);ck(approx(s.strict),1.15378145,1e-9);ck(approx(s.frontier),79.02716576207645,1e-9); // rounded displayed inputs; not the archived unrounded calculation
+ck(approx(s.strict),1.153851,0.00009);ck(approx(s.frontier),79.026585,0.0008);
+let e=calculate({...presets.hatta,nu:'10',q:'1',F:'0',m:'1',c:'0',bmin:'0.1',bmax:'0.2'});assert.equal(cmp(e.strict,parse('0')),0);assert.ok(cmp(e.minimax,parse('0'))>0);assert.equal(calculate({...presets.hatta,q:'0'}).frontier,null);assert.equal(calculate({...presets.hatta,nu:'0'}).qreq,null);assert.throws(()=>calculate({...presets.hatta,q:'1.1'}));assert.throws(()=>calculate({...presets.hatta,bmin:'1'}));
+let b=[{l:'0',u:'80',value:'60',revealed:false},{l:'20',u:'25',value:'22',revealed:false},{l:'10',u:'10',value:'10',revealed:true}];let r=thresholdBounds(b,'80');assert.equal(r.status,'UNRESOLVED');ck(approx(r.L),30);ck(approx(r.U),115);b[0].revealed=true;assert.equal(thresholdBounds(b,'80').status,'YES');assert.equal(thresholdBounds(b,'96').status,'NO');assert.equal(thresholdBounds(b,'90').status,'YES');b[0].value='81';assert.throws(()=>thresholdBounds(b,'80'));console.log('PASS: exact rational planning and interval decision fixtures, published Hatta/synthetic rounded anchors, strict equality, invalid inputs and reveal conflicts.');

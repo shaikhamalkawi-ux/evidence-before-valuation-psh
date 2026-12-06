@@ -1,0 +1,411 @@
+{
+  "status": "PASS",
+  "scope": "15 explicitly named reconstructed portfolios, not the historical 39. Conservative guarantee on target/count intervals and exact two-value price contributions. Normalized width uses initial query width; original heuristic implementation absent.",
+  "portfolios": 15,
+  "policy_runs": 75,
+  "subsets": 1184,
+  "checks": [
+    {
+      "check": "July_all queries/union",
+      "actual": [
+        6574,
+        9
+      ],
+      "expected": [
+        6574,
+        9
+      ],
+      "match": true
+    },
+    {
+      "check": "July_thresholds queries/union",
+      "actual": [
+        4556,
+        8
+      ],
+      "expected": [
+        4556,
+        8
+      ],
+      "match": true
+    },
+    {
+      "check": "price_thresholds queries/union",
+      "actual": [
+        20,
+        7
+      ],
+      "expected": [
+        20,
+        7
+      ],
+      "match": true
+    },
+    {
+      "check": "July_all/Time",
+      "actual": 9,
+      "expected": 9,
+      "match": true
+    },
+    {
+      "check": "July_thresholds/Time",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "July_thresholds/Width",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "July_thresholds/Guarantee",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "price_thresholds/Time",
+      "actual": 2,
+      "expected": 2,
+      "match": true
+    },
+    {
+      "check": "price_thresholds/Width",
+      "actual": 2,
+      "expected": 2,
+      "match": true
+    },
+    {
+      "check": "price_thresholds/Guarantee",
+      "actual": 2,
+      "expected": 2,
+      "match": true
+    },
+    {
+      "check": "price_thresholds/Coverage",
+      "actual": 4,
+      "expected": 4,
+      "match": true
+    },
+    {
+      "check": "price_0.01/Time",
+      "actual": 2,
+      "expected": 2,
+      "match": true
+    },
+    {
+      "check": "price_0.01/Coverage",
+      "actual": 1,
+      "expected": 1,
+      "match": true
+    },
+    {
+      "check": "price_0.01/Guarantee",
+      "actual": 1,
+      "expected": 1,
+      "match": true
+    },
+    {
+      "check": "2025_5_counts/Ambiguity",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_5_presence/Ambiguity",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_5_counts/Time",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_5_presence/Time",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_5_counts/Coverage",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_5_presence/Coverage",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_5_counts/Width",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_5_presence/Width",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_5_counts/Guarantee",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_5_presence/Guarantee",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_10_counts/Ambiguity",
+      "actual": 1,
+      "expected": 1,
+      "match": true
+    },
+    {
+      "check": "2025_10_presence/Ambiguity",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_10_counts/Time",
+      "actual": 1,
+      "expected": 1,
+      "match": true
+    },
+    {
+      "check": "2025_10_presence/Time",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_10_counts/Coverage",
+      "actual": 1,
+      "expected": 1,
+      "match": true
+    },
+    {
+      "check": "2025_10_presence/Coverage",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_10_counts/Width",
+      "actual": 1,
+      "expected": 1,
+      "match": true
+    },
+    {
+      "check": "2025_10_presence/Width",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_10_counts/Guarantee",
+      "actual": 1,
+      "expected": 1,
+      "match": true
+    },
+    {
+      "check": "2025_10_presence/Guarantee",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_15_counts/Ambiguity",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_15_presence/Ambiguity",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_15_counts/Time",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_15_presence/Time",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_15_counts/Coverage",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_15_presence/Coverage",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_15_counts/Width",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_15_presence/Width",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_15_counts/Guarantee",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_15_presence/Guarantee",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_30_counts/Ambiguity",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_30_presence/Ambiguity",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_30_counts/Time",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_30_presence/Time",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_30_counts/Coverage",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_30_presence/Coverage",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_30_counts/Width",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_30_presence/Width",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_30_counts/Guarantee",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_30_presence/Guarantee",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_60_counts/Ambiguity",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_60_presence/Ambiguity",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_60_counts/Time",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_60_presence/Time",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_60_counts/Coverage",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_60_presence/Coverage",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_60_counts/Width",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_60_presence/Width",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    },
+    {
+      "check": "2025_60_counts/Guarantee",
+      "actual": 3,
+      "expected": 3,
+      "match": true
+    },
+    {
+      "check": "2025_60_presence/Guarantee",
+      "actual": 0,
+      "expected": 0,
+      "match": true
+    }
+  ]
+}

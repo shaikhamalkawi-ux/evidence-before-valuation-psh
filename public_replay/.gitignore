@@ -1,0 +1,7 @@
+**/__pycache__/
+*.pyc
+ext1/inputs/
+ext1/results/
+historical/inputs/
+historical/results/
+*.part

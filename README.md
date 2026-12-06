@@ -1,5 +1,15 @@
 # ECON-CERT: evidence before economic attribution in pumped-storage hydropower
 
+## Public methods update — 6 December 2026
+
+- **[ECON-CERT application — browser demonstrator](docs/index.html)** (download raw HTML and open locally; no login or server required).
+- **[Hosted GitHub Pages application](https://shaikhamalkawi-ux.github.io/evidence-before-valuation-psh/)** — repository Pages activation is required; the standalone HTML is the immediate public fallback.
+- **[New public reproducibility companion](public_replay/README.md)**: recovered S9–S14 methods, R47/R47R1 frozen-transfer code, selected derived results, source SHA-256 locks and runnable examples. These are development-stage methods and conditional numerical diagnostics, not a completed empirical economic certificate or an adopted manuscript. Restricted source data and private drafts are not redistributed.
+
+The historical repository contents below describe the earlier public release. They remain intact; this is an additive update. Verify the new files from the repository root with `sha256sum -c public_replay/SHA256SUMS.txt`.
+
+---
+
 Companion **public, source-bounded reproducibility repository** for the author-review manuscript:
 
 > **Evidence Before Economic Attribution: A Utility-Planning Audit Framework for Hatta and Wivenhoe Pumped Storage**  

@@ -1,0 +1,329 @@
+{
+  "status": "PASS",
+  "scope": "Reconstructed S9 query engine on preserved monthly projections, selected verified native XML ledger and filtered 2025 archive; not an independent analyst trial. Exact finite price minimax and realized subset minima. Not full 39-portfolio original replay.",
+  "summary": {
+    "2022_target": {
+      "queries": 6552,
+      "affected": 35,
+      "policy_answers": 26208,
+      "Full_reads": 2160,
+      "Full_cost": 1079377407,
+      "Ambiguity_reads": 41,
+      "Ambiguity_cost": 20568620,
+      "Time_reads": 41,
+      "Time_cost": 20568620,
+      "Width_reads": 41,
+      "Width_cost": 20568620
+    },
+    "2022_price": {
+      "queries": 22,
+      "affected": 12,
+      "policy_answers": 88,
+      "Full_reads": 1032,
+      "Full_cost": 515692356,
+      "Ambiguity_reads": 72,
+      "Ambiguity_cost": 36201832,
+      "Time_reads": 18,
+      "Time_cost": 9049039,
+      "Width_reads": 18,
+      "Width_cost": 9049039
+    },
+    "2025_count": {
+      "queries": 1860,
+      "affected": 46,
+      "policy_answers": 7440,
+      "Full_reads": 251,
+      "Full_cost": 2668,
+      "Ambiguity_reads": 71,
+      "Ambiguity_cost": 1124,
+      "Time_reads": 61,
+      "Time_cost": 968,
+      "Width_reads": 58,
+      "Width_cost": 896
+    }
+  },
+  "checks": [
+    {
+      "check": "S26_2022_target",
+      "expected": [
+        6552,
+        35,
+        41,
+        41,
+        41
+      ],
+      "actual": [
+        6552,
+        35,
+        41,
+        41,
+        41
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S26_2022_price",
+      "expected": [
+        22,
+        12,
+        72,
+        18,
+        18
+      ],
+      "actual": [
+        22,
+        12,
+        72,
+        18,
+        18
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S26_2025_count",
+      "expected": [
+        1860,
+        46,
+        71,
+        61,
+        58
+      ],
+      "actual": [
+        1860,
+        46,
+        71,
+        61,
+        58
+      ],
+      "pass_": true
+    },
+    {
+      "check": "2025 exact-count shared cache 5min",
+      "expected": 0,
+      "actual": 0,
+      "pass_": true
+    },
+    {
+      "check": "2025 exact-count shared cache 10min",
+      "expected": 1,
+      "actual": 1,
+      "pass_": true
+    },
+    {
+      "check": "2025 exact-count shared cache 15min",
+      "expected": 3,
+      "actual": 3,
+      "pass_": true
+    },
+    {
+      "check": "2025 exact-count shared cache 30min",
+      "expected": 3,
+      "actual": 3,
+      "pass_": true
+    },
+    {
+      "check": "2025 exact-count shared cache 60min",
+      "expected": 3,
+      "actual": 3,
+      "pass_": true
+    },
+    {
+      "check": "Ambiguity_cost",
+      "expected": 1124,
+      "actual": 1124,
+      "pass_": true
+    },
+    {
+      "check": "Time_cost",
+      "expected": 968,
+      "actual": 968,
+      "pass_": true
+    },
+    {
+      "check": "Width_cost",
+      "expected": 896,
+      "actual": 896,
+      "pass_": true
+    },
+    {
+      "check": "S27 pair 1/100",
+      "expected": [
+        1,
+        7
+      ],
+      "actual": [
+        1,
+        7
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 pair 1",
+      "expected": [
+        1,
+        3
+      ],
+      "actual": [
+        1,
+        3
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 pair 10",
+      "expected": [
+        1,
+        3
+      ],
+      "actual": [
+        1,
+        3
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 pair 100",
+      "expected": [
+        1,
+        3
+      ],
+      "actual": [
+        1,
+        3
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 pair 1000",
+      "expected": [
+        1,
+        1
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 pair 10000",
+      "expected": [
+        1,
+        1
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 pair 100000",
+      "expected": [
+        1,
+        1
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 pair 1000000",
+      "expected": [
+        1,
+        1
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 pair 5000000",
+      "expected": [
+        1,
+        1
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 pair 10000000",
+      "expected": [
+        0,
+        0
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 all_thresholds members",
+      "expected": [
+        2,
+        7
+      ],
+      "actual": [
+        2,
+        7
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 both_exact_totals members",
+      "expected": [
+        7,
+        7
+      ],
+      "actual": [
+        7,
+        7
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 all_thresholds compressed_bytes",
+      "expected": [
+        1007831,
+        3519027
+      ],
+      "actual": [
+        1007831,
+        3519027
+      ],
+      "pass_": true
+    },
+    {
+      "check": "S27 both_exact_totals compressed_bytes",
+      "expected": [
+        3519027,
+        3519027
+      ],
+      "actual": [
+        3519027,
+        3519027
+      ],
+      "pass_": true
+    }
+  ],
+  "price_nonconstant_members": [
+    "2022/07/05 09:20:00",
+    "2022/07/05 09:25:00",
+    "2022/07/05 09:30:00",
+    "2022/07/05 09:35:00",
+    "2022/07/05 09:40:00",
+    "2022/07/05 10:05:00",
+    "2022/07/05 15:15:00"
+  ],
+  "price_candidate_completions": 256,
+  "native_archive_sha256": "a3743949511a3f2fe94b9f84d413fbf923c4752addb6f9276bf9af8c7da96f1a",
+  "source_extract_sha256": "c58306c074db00003f7f2dea769b053a29f10ea661e02670f3033f250e0120a7"
+}

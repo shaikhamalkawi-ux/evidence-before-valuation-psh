@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "scope": "Reconstructed two-hour S36 modes, no parameter fitting; all terminal answers checked on exact integer full-point reference. Does not recover original historical verifier or other block widths.",
+  "paths": 5760,
+  "terminal_answers": 69120,
+  "checks": [
+    {
+      "mode": 0,
+      "policy": 0,
+      "actual": [
+        85692,
+        61676,
+        44035,
+        32027
+      ],
+      "expected": [
+        85692,
+        61676,
+        44035,
+        32027
+      ],
+      "match": true
+    },
+    {
+      "mode": 0,
+      "policy": 1,
+      "actual": [
+        59783,
+        35758,
+        32330,
+        20322
+      ],
+      "expected": [
+        59783,
+        35758,
+        32330,
+        20322
+      ],
+      "match": true
+    },
+    {
+      "mode": 2,
+      "policy": 0,
+      "actual": [
+        97785,
+        72833,
+        49979,
+        37503
+      ],
+      "expected": [
+        97785,
+        72833,
+        49979,
+        37503
+      ],
+      "match": true
+    },
+    {
+      "mode": 1,
+      "policy": 0,
+      "actual": [
+        87788,
+        62836,
+        45369,
+        32893
+      ],
+      "expected": [
+        87788,
+        62836,
+        45369,
+        32893
+      ],
+      "match": true
+    },
+    {
+      "mode": 1,
+      "policy": 1,
+      "actual": [
+        60469,
+        35517,
+        32975,
+        20499
+      ],
+      "expected": [
+        60469,
+        35517,
+        32975,
+        20499
+      ],
+      "match": true
+    },
+    {
+      "mode": 1,
+      "policy": 2,
+      "actual": [
+        64423,
+        39471,
+        35756,
+        23280
+      ],
+      "expected": [
+        64423,
+        39471,
+        35756,
+        23280
+      ],
+      "match": true
+    }
+  ]
+}

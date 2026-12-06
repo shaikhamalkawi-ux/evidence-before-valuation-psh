@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "scope": "Reconstructed S12.1 minimum departure, first-ten-date calibration and held-out chronological evaluation; signed-rate calibration uses maximum of registered and observed absolute adjacent step on calibration dates. Original LP/784 boundary ledgers not asserted.",
+  "checks": [
+    {
+      "check": "calibration delta MW",
+      "actual": {
+        "SNOWYP": 1.6,
+        "SHPUMP": 30.847655
+      },
+      "expected": {
+        "SNOWYP": 1.6,
+        "SHPUMP": 30.847655
+      },
+      "match": true
+    },
+    {
+      "check": "evaluation coverage",
+      "actual": {
+        "departure": 36,
+        "signed": 36,
+        "registered": 20,
+        "common": 36
+      },
+      "expected": {
+        "departure": 36,
+        "signed": 36,
+        "registered": 20,
+        "common": 36
+      },
+      "match": true
+    },
+    {
+      "check": "common workload additional reads",
+      "actual": [
+        26191,
+        29558
+      ],
+      "expected": [
+        26191,
+        29558
+      ],
+      "match": true
+    },
+    {
+      "check": "full common withheld",
+      "actual": 36072,
+      "expected": 36072,
+      "match": true
+    },
+    {
+      "check": "hidden departure conflicts",
+      "actual": 11,
+      "expected": 11,
+      "match": true
+    },
+    {
+      "check": "hidden-conflict workloads",
+      "actual": 48,
+      "expected": 48,
+      "match": true
+    },
+    {
+      "check": "departure-expanded retain/loss",
+      "actual": [
+        77,
+        115
+      ],
+      "expected": [
+        77,
+        115
+      ],
+      "match": true
+    }
+  ],
+  "paths": 320,
+  "signed_rate_MW_per_5min": {
+    "SNOWYP": 600.0,
+    "SHPUMP": 121.69531
+  }
+}

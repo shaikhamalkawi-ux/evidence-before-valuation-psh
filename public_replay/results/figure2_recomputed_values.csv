@@ -1,0 +1,9 @@
+panel,condition,range_price_width,joint_price_width,joint_centered,source
+a,0,7483,2783,1403,R46 Table S34
+a,0.1,7638,3143,1646,R46 Table S34
+a,1,8515,4303,2798,R46 Table S34
+a,5,8662,5907,4817,R46 Table S34
+a,10,8759,6492,5461,R46 Table S34
+b,Hourly,3261,3990,4088,"R46 reported comparator counts; centered count reconstructed by two exact engines on archived July source, 80 path matches"
+b,2-hour,2877,2595,2641,"R46 reported comparator counts; centered count reconstructed by two exact engines on archived July source, 80 path matches"
+b,Daily,8515,4303,2798,R46 reported counts; exact replay

@@ -1,0 +1,16 @@
+{
+  "scope": "Original S14.2 exact five-moment completion family; exact rational primal/dual admission after independent numerical basis proposal. Reconstructed implementation.",
+  "positive_queries": 1452,
+  "undefined_queries": 468,
+  "endpoints": 2904,
+  "exact_endpoints": 2904,
+  "failed": 0,
+  "exact_verified_queries": 1452,
+  "positive_resolved_exact": 37,
+  "total_resolved_exact": 505,
+  "expected_total_resolved": 505,
+  "expected_total_unresolved": 1415,
+  "max_exact_numeric_difference": 0.0034711009170336204,
+  "numerical_positive_resolved_diagnostic": 37,
+  "status": "PASS"
+}

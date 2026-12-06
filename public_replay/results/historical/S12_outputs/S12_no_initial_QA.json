@@ -1,0 +1,258 @@
+{
+  "status": "PASS",
+  "scope": "Reconstructed no-initial source-summary replay on original July archive for the 40 prespecified NSW evaluation pump-days; not original historical code. No new empirical population.",
+  "checks": [
+    {
+      "check": "Table S34 0.0MW",
+      "expected": [
+        136,
+        7483,
+        3170,
+        2783,
+        1403
+      ],
+      "actual": [
+        136,
+        7483,
+        3170,
+        2783,
+        1403
+      ],
+      "pass": true
+    },
+    {
+      "check": "Table S34 0.1MW",
+      "expected": [
+        133,
+        7638,
+        3624,
+        3143,
+        1646
+      ],
+      "actual": [
+        133,
+        7638,
+        3624,
+        3143,
+        1646
+      ],
+      "pass": true
+    },
+    {
+      "check": "Table S34 1.0MW",
+      "expected": [
+        128,
+        8515,
+        4629,
+        4303,
+        2798
+      ],
+      "actual": [
+        128,
+        8515,
+        4629,
+        4303,
+        2798
+      ],
+      "pass": true
+    },
+    {
+      "check": "Table S34 5.0MW",
+      "expected": [
+        115,
+        8662,
+        6008,
+        5907,
+        4817
+      ],
+      "actual": [
+        115,
+        8662,
+        6008,
+        5907,
+        4817
+      ],
+      "pass": true
+    },
+    {
+      "check": "Table S34 10.0MW",
+      "expected": [
+        102,
+        8759,
+        6366,
+        6492,
+        5461
+      ],
+      "actual": [
+        102,
+        8759,
+        6366,
+        6492,
+        5461
+      ],
+      "pass": true
+    },
+    {
+      "check": "Figure 2b 12 range/price",
+      "expected": 3261,
+      "actual": 3261,
+      "pass": true
+    },
+    {
+      "check": "Figure 2b 12 joint/price",
+      "expected": 3990,
+      "actual": 3990,
+      "pass": true
+    },
+    {
+      "check": "Figure 2b 24 range/price",
+      "expected": 2877,
+      "actual": 2877,
+      "pass": true
+    },
+    {
+      "check": "Figure 2b 24 joint/price",
+      "expected": 2595,
+      "actual": 2595,
+      "pass": true
+    }
+  ],
+  "paths": 1040,
+  "terminal_answers": 4160,
+  "summary": {
+    "288/0/range/price": {
+      "initial_resolved": 23,
+      "raw_reveals": 7403,
+      "disclosed": 7483
+    },
+    "288/0/joint/time": {
+      "initial_resolved": 136,
+      "raw_reveals": 3050,
+      "disclosed": 3170
+    },
+    "288/0/joint/price": {
+      "initial_resolved": 136,
+      "raw_reveals": 2663,
+      "disclosed": 2783
+    },
+    "288/0/joint/center": {
+      "initial_resolved": 136,
+      "raw_reveals": 1283,
+      "disclosed": 1403
+    },
+    "288/100000/range/price": {
+      "initial_resolved": 21,
+      "raw_reveals": 7558,
+      "disclosed": 7638
+    },
+    "288/100000/joint/time": {
+      "initial_resolved": 133,
+      "raw_reveals": 3504,
+      "disclosed": 3624
+    },
+    "288/100000/joint/price": {
+      "initial_resolved": 133,
+      "raw_reveals": 3023,
+      "disclosed": 3143
+    },
+    "288/100000/joint/center": {
+      "initial_resolved": 133,
+      "raw_reveals": 1526,
+      "disclosed": 1646
+    },
+    "288/1000000/range/price": {
+      "initial_resolved": 17,
+      "raw_reveals": 8435,
+      "disclosed": 8515
+    },
+    "288/1000000/joint/time": {
+      "initial_resolved": 128,
+      "raw_reveals": 4509,
+      "disclosed": 4629
+    },
+    "288/1000000/joint/price": {
+      "initial_resolved": 128,
+      "raw_reveals": 4183,
+      "disclosed": 4303
+    },
+    "288/1000000/joint/center": {
+      "initial_resolved": 128,
+      "raw_reveals": 2678,
+      "disclosed": 2798
+    },
+    "288/5000000/range/price": {
+      "initial_resolved": 15,
+      "raw_reveals": 8582,
+      "disclosed": 8662
+    },
+    "288/5000000/joint/time": {
+      "initial_resolved": 115,
+      "raw_reveals": 5888,
+      "disclosed": 6008
+    },
+    "288/5000000/joint/price": {
+      "initial_resolved": 115,
+      "raw_reveals": 5787,
+      "disclosed": 5907
+    },
+    "288/5000000/joint/center": {
+      "initial_resolved": 115,
+      "raw_reveals": 4697,
+      "disclosed": 4817
+    },
+    "288/10000000/range/price": {
+      "initial_resolved": 12,
+      "raw_reveals": 8679,
+      "disclosed": 8759
+    },
+    "288/10000000/joint/time": {
+      "initial_resolved": 102,
+      "raw_reveals": 6246,
+      "disclosed": 6366
+    },
+    "288/10000000/joint/price": {
+      "initial_resolved": 102,
+      "raw_reveals": 6372,
+      "disclosed": 6492
+    },
+    "288/10000000/joint/center": {
+      "initial_resolved": 102,
+      "raw_reveals": 5341,
+      "disclosed": 5461
+    },
+    "12/1000000/range/price": {
+      "initial_resolved": 138,
+      "raw_reveals": 1341,
+      "disclosed": 3261
+    },
+    "12/1000000/joint/price": {
+      "initial_resolved": 151,
+      "raw_reveals": 1110,
+      "disclosed": 3990
+    },
+    "12/1000000/joint/center": {
+      "initial_resolved": 151,
+      "raw_reveals": 1208,
+      "disclosed": 4088
+    },
+    "24/1000000/range/price": {
+      "initial_resolved": 121,
+      "raw_reveals": 1917,
+      "disclosed": 2877
+    },
+    "24/1000000/joint/price": {
+      "initial_resolved": 150,
+      "raw_reveals": 1155,
+      "disclosed": 2595
+    },
+    "24/1000000/joint/center": {
+      "initial_resolved": 150,
+      "raw_reveals": 1201,
+      "disclosed": 2641
+    }
+  },
+  "newly_recovered_figure2b_centered_counts": {
+    "12points": 4088,
+    "24points": 2641
+  }
+}

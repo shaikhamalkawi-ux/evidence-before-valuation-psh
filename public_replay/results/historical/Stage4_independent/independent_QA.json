@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "exact independent endpoint certificates",
+      "actual": 2904,
+      "expected": 2904,
+      "match": true
+    },
+    {
+      "check": "positive resolved",
+      "actual": 37,
+      "expected": 37,
+      "match": true
+    },
+    {
+      "check": "two opposite-decision feasible endpoint witnesses",
+      "actual": 1415,
+      "expected": 1415,
+      "match": true
+    },
+    {
+      "check": "undefined domain questions",
+      "actual": 468,
+      "expected": 468,
+      "match": true
+    },
+    {
+      "check": "direct vs separate chronological set1",
+      "actual": [
+        224,
+        96,
+        0
+      ],
+      "expected": [
+        224,
+        96,
+        0
+      ],
+      "match": true
+    },
+    {
+      "check": "domain-field absolute difference set1",
+      "actual": -9997,
+      "expected": -9997,
+      "match": true
+    },
+    {
+      "check": "direct vs separate chronological set2",
+      "actual": [
+        106,
+        54,
+        0
+      ],
+      "expected": [
+        106,
+        54,
+        0
+      ],
+      "match": true
+    },
+    {
+      "check": "domain-field absolute difference set2",
+      "actual": -4610,
+      "expected": -4610,
+      "match": true
+    },
+    {
+      "check": "joint ABS vs range ABS, second set/domain",
+      "actual": [
+        35,
+        43,
+        82
+      ],
+      "expected": [
+        35,
+        43,
+        82
+      ],
+      "match": true
+    },
+    {
+      "check": "second set/domain cost difference",
+      "actual": 177,
+      "expected": 177,
+      "match": true
+    }
+  ],
+  "five_moment_equalities": 14520,
+  "dual_inequalities": 836352,
+  "scope": "Read-only exact verification of saved primal/dual endpoint witnesses, including dependent original moment rows, and S13 fixed path comparisons; not a new experiment."
+}

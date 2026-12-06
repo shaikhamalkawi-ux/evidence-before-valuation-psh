@@ -1,0 +1,187 @@
+{
+  "status": "PASS",
+  "scope": "S12.3 four primary hourly masked policies at 1 MW and S35 fixed exact report tolerance grid. Not the full original 7000-path suite or departure/rounded-as-exact checks.",
+  "masked_paths": 640,
+  "masked_terminal_answers": 2560,
+  "precision_brackets": 1090,
+  "checks": [
+    {
+      "check": "range/price disclosure",
+      "actual": 18079,
+      "expected": 18079,
+      "match": true
+    },
+    {
+      "check": "range/price initial resolved",
+      "actual": 555,
+      "expected": 555,
+      "match": true
+    },
+    {
+      "check": "marginal/price disclosure",
+      "actual": 21755,
+      "expected": 21755,
+      "match": true
+    },
+    {
+      "check": "marginal/price initial resolved",
+      "actual": 558,
+      "expected": 558,
+      "match": true
+    },
+    {
+      "check": "joint/price disclosure",
+      "actual": 21240,
+      "expected": 21240,
+      "match": true
+    },
+    {
+      "check": "joint/price initial resolved",
+      "actual": 606,
+      "expected": 606,
+      "match": true
+    },
+    {
+      "check": "joint/center disclosure",
+      "actual": 21550,
+      "expected": 21550,
+      "match": true
+    },
+    {
+      "check": "joint/center initial resolved",
+      "actual": 606,
+      "expected": 606,
+      "match": true
+    },
+    {
+      "check": "S35 hourly_masked",
+      "actual": [
+        636,
+        606,
+        572,
+        506,
+        591
+      ],
+      "expected": [
+        636,
+        606,
+        572,
+        506,
+        591
+      ],
+      "match": true
+    },
+    {
+      "check": "S35 hourly_none",
+      "actual": [
+        159,
+        151,
+        141,
+        124,
+        147
+      ],
+      "expected": [
+        159,
+        151,
+        141,
+        124,
+        147
+      ],
+      "match": true
+    },
+    {
+      "check": "S35 twohour_none",
+      "actual": [
+        159,
+        150,
+        138,
+        123,
+        145
+      ],
+      "expected": [
+        159,
+        150,
+        138,
+        123,
+        145
+      ],
+      "match": true
+    },
+    {
+      "check": "S35 daily_none",
+      "actual": [
+        136,
+        128,
+        114,
+        103,
+        120
+      ],
+      "expected": [
+        136,
+        128,
+        114,
+        103,
+        120
+      ],
+      "match": true
+    },
+    {
+      "check": "precision initially resolved",
+      "actual": 1090,
+      "expected": 1090,
+      "match": true
+    },
+    {
+      "check": "precision right censored",
+      "actual": 220,
+      "expected": 220,
+      "match": true
+    }
+  ],
+  "summary": [
+    {
+      "workload": "hourly_masked",
+      "counts": [
+        636,
+        606,
+        572,
+        506,
+        591
+      ],
+      "right_censored": 153
+    },
+    {
+      "workload": "hourly_none",
+      "counts": [
+        159,
+        151,
+        141,
+        124,
+        147
+      ],
+      "right_censored": 31
+    },
+    {
+      "workload": "twohour_none",
+      "counts": [
+        159,
+        150,
+        138,
+        123,
+        145
+      ],
+      "right_censored": 27
+    },
+    {
+      "workload": "daily_none",
+      "counts": [
+        136,
+        128,
+        114,
+        103,
+        120
+      ],
+      "right_censored": 9
+    }
+  ]
+}

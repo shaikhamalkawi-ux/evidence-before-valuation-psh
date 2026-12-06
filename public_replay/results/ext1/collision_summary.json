@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "constant_days": 20,
+  "distinct_constant_patterns": 6,
+  "queries_verified_per_pattern": 747,
+  "distinct_pattern_query_checks": 4482,
+  "constant_day_queries_proven_ambiguous": 14940,
+  "additional_nonconstant_queries_with_same_payload_opposite_truth": 848,
+  "total_proven_ambiguous": 15788,
+  "unresolved_total": 17922,
+  "remaining_not_proven_ambiguous": 2134,
+  "scope": "Finite integer-micro-MW positive-part traces, frozen cumulative codec, fixed query set. Synthetic witness traces are not measurements. No conclusion for unproven cases."
+}

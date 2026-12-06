@@ -1,0 +1,486 @@
+{
+  "status": "PASS",
+  "scope": "Reconstructed July S14.1 ranks, S14.2 joint quarter bounds, S14.3\u20135 all principal fixed releases, paired aggregate S14.6 and July S14.7 defined counts using hash-recovered archive and frozen R47 code. Exact-moment LP quarter branch, all original verifier counts, bootstrap, and September source branch not covered by this run.",
+  "frozen_engine_sha256": "5979a6eb6fc47e3eb40fe13f661c4153786989850295808e2f5e3a26e9ad8dde",
+  "checks": [
+    {
+      "check": "positive days",
+      "actual": 363,
+      "expected": 363,
+      "pass": true
+    },
+    {
+      "check": "negative raw transformed",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "check": "ranks",
+      "actual": {
+        "0": 117,
+        "3": 34,
+        "4": 324,
+        "5": 5
+      },
+      "expected": {
+        "0": 117,
+        "3": 34,
+        "4": 324,
+        "5": 5
+      },
+      "pass": true
+    },
+    {
+      "check": "fixed-workload scalar count",
+      "actual": 1540,
+      "expected": 1540,
+      "pass": true
+    },
+    {
+      "check": "identical price vectors by date set",
+      "actual": [
+        304,
+        152
+      ],
+      "expected": [
+        304,
+        152
+      ],
+      "pass": true
+    },
+    {
+      "check": "positive strict price-stage answers",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "S37 joint/domain quarters",
+      "actual": 1684,
+      "expected": 1684,
+      "pass": true
+    },
+    {
+      "check": "S37 joint/total quarters",
+      "actual": 1734,
+      "expected": 1734,
+      "pass": true
+    },
+    {
+      "check": "S38 daily_total",
+      "actual": [
+        3384,
+        468,
+        0
+      ],
+      "expected": [
+        3384,
+        468,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "check": "S38 joint2h_total",
+      "actual": [
+        55656,
+        1734,
+        66798
+      ],
+      "expected": [
+        55656,
+        1734,
+        66798
+      ],
+      "pass": true
+    },
+    {
+      "check": "S38 exact2h",
+      "actual": [
+        35328,
+        1920,
+        43255
+      ],
+      "expected": [
+        35328,
+        1920,
+        43255
+      ],
+      "pass": true
+    },
+    {
+      "check": "S38 exact1h",
+      "actual": [
+        70176,
+        1920,
+        60741
+      ],
+      "expected": [
+        70176,
+        1920,
+        60741
+      ],
+      "pass": true
+    },
+    {
+      "check": "S38 exact30m",
+      "actual": [
+        139872,
+        1920,
+        77133
+      ],
+      "expected": [
+        139872,
+        1920,
+        77133
+      ],
+      "pass": true
+    },
+    {
+      "check": "S38 range2h",
+      "actual": [
+        70176,
+        1920,
+        70854
+      ],
+      "expected": [
+        70176,
+        1920,
+        70854
+      ],
+      "pass": true
+    },
+    {
+      "check": "S38 range1h",
+      "actual": [
+        139872,
+        1920,
+        81172
+      ],
+      "expected": [
+        139872,
+        1920,
+        81172
+      ],
+      "pass": true
+    },
+    {
+      "check": "S39 exact1h",
+      "actual": [
+        60741,
+        99056,
+        159797
+      ],
+      "expected": [
+        60741,
+        99056,
+        159797
+      ],
+      "pass": true
+    },
+    {
+      "check": "S39 range2h",
+      "actual": [
+        70854,
+        139079,
+        209933
+      ],
+      "expected": [
+        70854,
+        139079,
+        209933
+      ],
+      "pass": true
+    },
+    {
+      "check": "S39 fixed15",
+      "actual": [
+        83451,
+        137200,
+        220651
+      ],
+      "expected": [
+        83451,
+        137200,
+        220651
+      ],
+      "pass": true
+    },
+    {
+      "check": "S14.4 fixed15 plus total",
+      "actual": 84479,
+      "expected": 84479,
+      "pass": true
+    },
+    {
+      "check": "S39/S40 ind5",
+      "actual": [
+        75965,
+        150134,
+        226099
+      ],
+      "expected": [
+        75965,
+        150134,
+        226099
+      ],
+      "pass": true
+    },
+    {
+      "check": "same budget ind5",
+      "actual": 68724,
+      "expected": 68724,
+      "pass": true
+    },
+    {
+      "check": "S39/S40 ind10",
+      "actual": [
+        79092,
+        156031,
+        235123
+      ],
+      "expected": [
+        79092,
+        156031,
+        235123
+      ],
+      "pass": true
+    },
+    {
+      "check": "same budget ind10",
+      "actual": 68724,
+      "expected": 68724,
+      "pass": true
+    },
+    {
+      "check": "S39/S40 ind15",
+      "actual": [
+        85796,
+        139260,
+        225056
+      ],
+      "expected": [
+        85796,
+        139260,
+        225056
+      ],
+      "pass": true
+    },
+    {
+      "check": "same budget ind15",
+      "actual": 68724,
+      "expected": 68724,
+      "pass": true
+    },
+    {
+      "check": "S39/S40 cum5",
+      "actual": [
+        83820,
+        165601,
+        249421
+      ],
+      "expected": [
+        83820,
+        165601,
+        249421
+      ],
+      "pass": true
+    },
+    {
+      "check": "same budget cum5",
+      "actual": 68724,
+      "expected": 68724,
+      "pass": true
+    },
+    {
+      "check": "S40 cum10",
+      "actual": [
+        79828,
+        157452,
+        237280
+      ],
+      "expected": [
+        79828,
+        157452,
+        237280
+      ],
+      "pass": true
+    },
+    {
+      "check": "S40 cum15",
+      "actual": [
+        85835,
+        139264,
+        225099
+      ],
+      "expected": [
+        85835,
+        139264,
+        225099
+      ],
+      "pass": true
+    },
+    {
+      "check": "hindsight time total",
+      "actual": 236858,
+      "expected": 236858,
+      "pass": true
+    },
+    {
+      "check": "paired ind10_all",
+      "actual": [
+        341,
+        21,
+        1
+      ],
+      "expected": [
+        341,
+        21,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "check": "paired hindsight_all",
+      "actual": [
+        340,
+        21,
+        2
+      ],
+      "expected": [
+        340,
+        21,
+        2
+      ],
+      "pass": true
+    },
+    {
+      "check": "paired ind5_all",
+      "actual": [
+        342,
+        21,
+        0
+      ],
+      "expected": [
+        342,
+        21,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "check": "S42 ind5",
+      "actual": 2866,
+      "expected": 2866,
+      "pass": true
+    },
+    {
+      "check": "S42 ind10",
+      "actual": 2841,
+      "expected": 2841,
+      "pass": true
+    },
+    {
+      "check": "S42 ind15",
+      "actual": 2808,
+      "expected": 2808,
+      "pass": true
+    },
+    {
+      "check": "S42 cum5",
+      "actual": 2890,
+      "expected": 2890,
+      "pass": true
+    },
+    {
+      "check": "S42 hindsight",
+      "actual": 2870,
+      "expected": 2870,
+      "pass": true
+    },
+    {
+      "check": "S42 tailored",
+      "actual": 2892,
+      "expected": 2892,
+      "pass": true
+    },
+    {
+      "check": "tailored payload bytes",
+      "actual": 9192,
+      "expected": 9192,
+      "pass": true
+    },
+    {
+      "check": "price undefined",
+      "actual": 468,
+      "expected": 468,
+      "pass": true
+    },
+    {
+      "check": "cumulative unresolved day IDs",
+      "actual": [
+        [
+          "BRAEMAR1",
+          "2022-07-21"
+        ],
+        [
+          "CHILDSF1",
+          "2022-07-31"
+        ]
+      ],
+      "expected": [
+        [
+          "BRAEMAR1",
+          "2022-07-21"
+        ],
+        [
+          "CHILDSF1",
+          "2022-07-31"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "check": "all positive identifier gains ind10_all",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "all date gains ind10_all",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "all positive identifier gains hindsight_all",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "all date gains hindsight_all",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    }
+  ],
+  "source_summary": {
+    "days": 480,
+    "positive": 363,
+    "negative_raw": 2,
+    "identical_RRP_ROP_set2": 152,
+    "positive_price_stage": 0,
+    "identical_RRP_ROP_set1": 304
+  },
+  "rank_counts": {
+    "3": 34,
+    "4": 324,
+    "0": 117,
+    "5": 5
+  },
+  "rows": 480,
+  "positive_window_containment_checks": 1084644,
+  "defined_price_checks_frozen": 10164
+}

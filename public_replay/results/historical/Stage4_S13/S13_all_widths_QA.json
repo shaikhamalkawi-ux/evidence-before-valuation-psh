@@ -1,0 +1,753 @@
+{
+  "status": "PASS",
+  "paths": 17280,
+  "terminal_answers": 207360,
+  "other_width_paths": 11520,
+  "scope": "All three prespecified block widths; terminal answers against exact reference. Historical individual verifier counts not asserted.",
+  "best_second_set": {
+    "0": {
+      "disclosed": 32330,
+      "config": [
+        24,
+        0,
+        1,
+        2,
+        0
+      ],
+      "match_range_abs_2h": true
+    },
+    "1": {
+      "disclosed": 20322,
+      "config": [
+        24,
+        0,
+        1,
+        2,
+        1
+      ],
+      "match_range_abs_2h": true
+    }
+  },
+  "all_aggregate_counts": [
+    {
+      "config": [
+        12,
+        0,
+        0,
+        1,
+        0
+      ],
+      "disclosed": 91061
+    },
+    {
+      "config": [
+        12,
+        0,
+        0,
+        1,
+        1
+      ],
+      "disclosed": 65173
+    },
+    {
+      "config": [
+        12,
+        0,
+        0,
+        2,
+        0
+      ],
+      "disclosed": 46956
+    },
+    {
+      "config": [
+        12,
+        0,
+        0,
+        2,
+        1
+      ],
+      "disclosed": 34012
+    },
+    {
+      "config": [
+        12,
+        0,
+        1,
+        1,
+        0
+      ],
+      "disclosed": 62851
+    },
+    {
+      "config": [
+        12,
+        0,
+        1,
+        1,
+        1
+      ],
+      "disclosed": 36963
+    },
+    {
+      "config": [
+        12,
+        0,
+        1,
+        2,
+        0
+      ],
+      "disclosed": 34022
+    },
+    {
+      "config": [
+        12,
+        0,
+        1,
+        2,
+        1
+      ],
+      "disclosed": 21078
+    },
+    {
+      "config": [
+        12,
+        1,
+        0,
+        1,
+        0
+      ],
+      "disclosed": 97212
+    },
+    {
+      "config": [
+        12,
+        1,
+        0,
+        1,
+        1
+      ],
+      "disclosed": 69452
+    },
+    {
+      "config": [
+        12,
+        1,
+        0,
+        2,
+        0
+      ],
+      "disclosed": 50089
+    },
+    {
+      "config": [
+        12,
+        1,
+        0,
+        2,
+        1
+      ],
+      "disclosed": 36209
+    },
+    {
+      "config": [
+        12,
+        1,
+        1,
+        1,
+        0
+      ],
+      "disclosed": 67690
+    },
+    {
+      "config": [
+        12,
+        1,
+        1,
+        1,
+        1
+      ],
+      "disclosed": 39930
+    },
+    {
+      "config": [
+        12,
+        1,
+        1,
+        2,
+        0
+      ],
+      "disclosed": 36549
+    },
+    {
+      "config": [
+        12,
+        1,
+        1,
+        2,
+        1
+      ],
+      "disclosed": 22669
+    },
+    {
+      "config": [
+        12,
+        1,
+        2,
+        1,
+        0
+      ],
+      "disclosed": 73456
+    },
+    {
+      "config": [
+        12,
+        1,
+        2,
+        1,
+        1
+      ],
+      "disclosed": 45696
+    },
+    {
+      "config": [
+        12,
+        1,
+        2,
+        2,
+        0
+      ],
+      "disclosed": 39753
+    },
+    {
+      "config": [
+        12,
+        1,
+        2,
+        2,
+        1
+      ],
+      "disclosed": 25873
+    },
+    {
+      "config": [
+        12,
+        2,
+        0,
+        1,
+        0
+      ],
+      "disclosed": 108628
+    },
+    {
+      "config": [
+        12,
+        2,
+        0,
+        1,
+        1
+      ],
+      "disclosed": 80868
+    },
+    {
+      "config": [
+        12,
+        2,
+        0,
+        2,
+        0
+      ],
+      "disclosed": 55612
+    },
+    {
+      "config": [
+        12,
+        2,
+        0,
+        2,
+        1
+      ],
+      "disclosed": 41732
+    },
+    {
+      "config": [
+        24,
+        0,
+        0,
+        1,
+        0
+      ],
+      "disclosed": 85692
+    },
+    {
+      "config": [
+        24,
+        0,
+        0,
+        1,
+        1
+      ],
+      "disclosed": 61676
+    },
+    {
+      "config": [
+        24,
+        0,
+        0,
+        2,
+        0
+      ],
+      "disclosed": 44035
+    },
+    {
+      "config": [
+        24,
+        0,
+        0,
+        2,
+        1
+      ],
+      "disclosed": 32027
+    },
+    {
+      "config": [
+        24,
+        0,
+        1,
+        1,
+        0
+      ],
+      "disclosed": 59783
+    },
+    {
+      "config": [
+        24,
+        0,
+        1,
+        1,
+        1
+      ],
+      "disclosed": 35758
+    },
+    {
+      "config": [
+        24,
+        0,
+        1,
+        2,
+        0
+      ],
+      "disclosed": 32330
+    },
+    {
+      "config": [
+        24,
+        0,
+        1,
+        2,
+        1
+      ],
+      "disclosed": 20322
+    },
+    {
+      "config": [
+        24,
+        1,
+        0,
+        1,
+        0
+      ],
+      "disclosed": 87788
+    },
+    {
+      "config": [
+        24,
+        1,
+        0,
+        1,
+        1
+      ],
+      "disclosed": 62836
+    },
+    {
+      "config": [
+        24,
+        1,
+        0,
+        2,
+        0
+      ],
+      "disclosed": 45369
+    },
+    {
+      "config": [
+        24,
+        1,
+        0,
+        2,
+        1
+      ],
+      "disclosed": 32893
+    },
+    {
+      "config": [
+        24,
+        1,
+        1,
+        1,
+        0
+      ],
+      "disclosed": 60469
+    },
+    {
+      "config": [
+        24,
+        1,
+        1,
+        1,
+        1
+      ],
+      "disclosed": 35517
+    },
+    {
+      "config": [
+        24,
+        1,
+        1,
+        2,
+        0
+      ],
+      "disclosed": 32975
+    },
+    {
+      "config": [
+        24,
+        1,
+        1,
+        2,
+        1
+      ],
+      "disclosed": 20499
+    },
+    {
+      "config": [
+        24,
+        1,
+        2,
+        1,
+        0
+      ],
+      "disclosed": 64423
+    },
+    {
+      "config": [
+        24,
+        1,
+        2,
+        1,
+        1
+      ],
+      "disclosed": 39471
+    },
+    {
+      "config": [
+        24,
+        1,
+        2,
+        2,
+        0
+      ],
+      "disclosed": 35756
+    },
+    {
+      "config": [
+        24,
+        1,
+        2,
+        2,
+        1
+      ],
+      "disclosed": 23280
+    },
+    {
+      "config": [
+        24,
+        2,
+        0,
+        1,
+        0
+      ],
+      "disclosed": 97785
+    },
+    {
+      "config": [
+        24,
+        2,
+        0,
+        1,
+        1
+      ],
+      "disclosed": 72833
+    },
+    {
+      "config": [
+        24,
+        2,
+        0,
+        2,
+        0
+      ],
+      "disclosed": 49979
+    },
+    {
+      "config": [
+        24,
+        2,
+        0,
+        2,
+        1
+      ],
+      "disclosed": 37503
+    },
+    {
+      "config": [
+        288,
+        0,
+        0,
+        1,
+        0
+      ],
+      "disclosed": 88877
+    },
+    {
+      "config": [
+        288,
+        0,
+        0,
+        1,
+        1
+      ],
+      "disclosed": 66577
+    },
+    {
+      "config": [
+        288,
+        0,
+        0,
+        2,
+        0
+      ],
+      "disclosed": 45136
+    },
+    {
+      "config": [
+        288,
+        0,
+        0,
+        2,
+        1
+      ],
+      "disclosed": 33986
+    },
+    {
+      "config": [
+        288,
+        0,
+        1,
+        1,
+        0
+      ],
+      "disclosed": 84729
+    },
+    {
+      "config": [
+        288,
+        0,
+        1,
+        1,
+        1
+      ],
+      "disclosed": 62368
+    },
+    {
+      "config": [
+        288,
+        0,
+        1,
+        2,
+        0
+      ],
+      "disclosed": 41962
+    },
+    {
+      "config": [
+        288,
+        0,
+        1,
+        2,
+        1
+      ],
+      "disclosed": 30759
+    },
+    {
+      "config": [
+        288,
+        1,
+        0,
+        1,
+        0
+      ],
+      "disclosed": 85330
+    },
+    {
+      "config": [
+        288,
+        1,
+        0,
+        1,
+        1
+      ],
+      "disclosed": 62952
+    },
+    {
+      "config": [
+        288,
+        1,
+        0,
+        2,
+        0
+      ],
+      "disclosed": 44085
+    },
+    {
+      "config": [
+        288,
+        1,
+        0,
+        2,
+        1
+      ],
+      "disclosed": 32896
+    },
+    {
+      "config": [
+        288,
+        1,
+        1,
+        1,
+        0
+      ],
+      "disclosed": 80517
+    },
+    {
+      "config": [
+        288,
+        1,
+        1,
+        1,
+        1
+      ],
+      "disclosed": 58124
+    },
+    {
+      "config": [
+        288,
+        1,
+        1,
+        2,
+        0
+      ],
+      "disclosed": 39413
+    },
+    {
+      "config": [
+        288,
+        1,
+        1,
+        2,
+        1
+      ],
+      "disclosed": 28224
+    },
+    {
+      "config": [
+        288,
+        1,
+        2,
+        1,
+        0
+      ],
+      "disclosed": 76581
+    },
+    {
+      "config": [
+        288,
+        1,
+        2,
+        1,
+        1
+      ],
+      "disclosed": 54203
+    },
+    {
+      "config": [
+        288,
+        1,
+        2,
+        2,
+        0
+      ],
+      "disclosed": 38516
+    },
+    {
+      "config": [
+        288,
+        1,
+        2,
+        2,
+        1
+      ],
+      "disclosed": 27281
+    },
+    {
+      "config": [
+        288,
+        2,
+        0,
+        1,
+        0
+      ],
+      "disclosed": 92460
+    },
+    {
+      "config": [
+        288,
+        2,
+        0,
+        1,
+        1
+      ],
+      "disclosed": 70082
+    },
+    {
+      "config": [
+        288,
+        2,
+        0,
+        2,
+        0
+      ],
+      "disclosed": 46255
+    },
+    {
+      "config": [
+        288,
+        2,
+        0,
+        2,
+        1
+      ],
+      "disclosed": 35066
+    }
+  ]
+}

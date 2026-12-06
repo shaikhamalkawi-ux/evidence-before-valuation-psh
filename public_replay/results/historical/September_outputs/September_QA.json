@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "source": "byte-matched retained filtered SCADA CSV in original R16 package, not full monthly ZIP reacquisition",
+  "rows": 17262,
+  "complete_days": 58,
+  "positive_days": 54,
+  "zero_days": 4,
+  "negative_points_transformed": 39,
+  "containment_checks": 161352,
+  "hindsight_wins": 54,
+  "Table_S41": {
+    "ind5": [
+      21223,
+      18409,
+      39632,
+      706
+    ],
+    "ind10": [
+      21457,
+      18511,
+      39968,
+      370
+    ],
+    "ind15": [
+      21285,
+      18343,
+      39628,
+      710
+    ],
+    "cum5": [
+      21628,
+      18663,
+      40291,
+      47
+    ]
+  }
+}

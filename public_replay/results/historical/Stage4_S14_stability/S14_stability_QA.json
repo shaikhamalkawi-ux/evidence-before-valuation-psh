@@ -1,0 +1,188 @@
+{
+  "scope": "Prespecified S14.6 omissions and paired within-segment overlapping date-block bootstrap; RNG implementation not recovered. No new field observations.",
+  "omission_checks": 82,
+  "bootstrap_ratios": 30000,
+  "checks": [
+    {
+      "check": "ind10_all aggregate gain",
+      "actual": 5.27,
+      "expected": 5.27,
+      "match": true
+    },
+    {
+      "check": "ind10_all date set gains",
+      "actual": [
+        4.28,
+        7.27
+      ],
+      "expected": [
+        4.28,
+        7.27
+      ],
+      "match": true
+    },
+    {
+      "check": "ind10_all identifier omission range",
+      "actual": [
+        4.19,
+        5.73
+      ],
+      "expected": [
+        4.19,
+        5.73
+      ],
+      "match": true
+    },
+    {
+      "check": "ind10_all seven-day omission range",
+      "actual": [
+        4.3,
+        6.0
+      ],
+      "expected": [
+        4.3,
+        6.0
+      ],
+      "match": true
+    },
+    {
+      "check": "ind10_all bootstrap 3",
+      "actual": [
+        4.12,
+        6.08
+      ],
+      "expected": [
+        4.12,
+        6.08
+      ],
+      "match": true
+    },
+    {
+      "check": "ind10_all all bootstrap gains positive 3",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "check": "ind10_all bootstrap 5",
+      "actual": [
+        4.24,
+        6.21
+      ],
+      "expected": [
+        4.24,
+        6.21
+      ],
+      "match": true
+    },
+    {
+      "check": "ind10_all all bootstrap gains positive 5",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "check": "ind10_all bootstrap 7",
+      "actual": [
+        4.26,
+        6.15
+      ],
+      "expected": [
+        4.26,
+        6.15
+      ],
+      "match": true
+    },
+    {
+      "check": "ind10_all all bootstrap gains positive 7",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "check": "hindsight_all aggregate gain",
+      "actual": 4.63,
+      "expected": 4.63,
+      "match": true
+    },
+    {
+      "check": "hindsight_all identifier omission range",
+      "actual": [
+        3.79,
+        5.04
+      ],
+      "expected": [
+        3.79,
+        5.04
+      ],
+      "match": true
+    },
+    {
+      "check": "hindsight_all seven-day omission range",
+      "actual": [
+        3.7,
+        5.24
+      ],
+      "expected": [
+        3.7,
+        5.24
+      ],
+      "match": true
+    },
+    {
+      "check": "hindsight_all bootstrap 3",
+      "actual": [
+        3.55,
+        5.35
+      ],
+      "expected": [
+        3.55,
+        5.35
+      ],
+      "match": true
+    },
+    {
+      "check": "hindsight_all all bootstrap gains positive 3",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "check": "hindsight_all bootstrap 5",
+      "actual": [
+        3.69,
+        5.42
+      ],
+      "expected": [
+        3.69,
+        5.42
+      ],
+      "match": true
+    },
+    {
+      "check": "hindsight_all all bootstrap gains positive 5",
+      "actual": true,
+      "expected": true,
+      "match": true
+    },
+    {
+      "check": "hindsight_all bootstrap 7",
+      "actual": [
+        3.71,
+        5.32
+      ],
+      "expected": [
+        3.71,
+        5.32
+      ],
+      "match": true
+    },
+    {
+      "check": "hindsight_all all bootstrap gains positive 7",
+      "actual": true,
+      "expected": true,
+      "match": true
+    }
+  ],
+  "status": "PASS"
+}

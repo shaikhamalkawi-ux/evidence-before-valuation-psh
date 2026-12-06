@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {
+      "key": "SCADA",
+      "url": "https://www.nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2026/MMSDM_2026_01/MMSDM_Historical_Data_SQLLoader/DATA/PUBLIC_ARCHIVE%23DISPATCH_UNIT_SCADA%23FILE01%23202601010000.zip",
+      "bytes": 33216354,
+      "sha256": "0ef066eb67aedeba5886270398eafcf4f14e4cf18a9a127e1accd9a20415aed0"
+    },
+    {
+      "key": "REGISTRY",
+      "url": "https://www.nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2026/MMSDM_2026_01/MMSDM_Historical_Data_SQLLoader/DATA/PUBLIC_ARCHIVE%23DUDETAILSUMMARY%23FILE01%23202601010000.zip",
+      "bytes": 351412,
+      "sha256": "b89c9e5ebcae7d1b6a94b23eff5fc1434c090cf797edd4798af95abae1df7bf0"
+    },
+    {
+      "key": "PRICE",
+      "url": "https://www.nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2026/MMSDM_2026_01/MMSDM_Historical_Data_SQLLoader/DATA/PUBLIC_ARCHIVE%23DISPATCHPRICE%23FILE01%23202601010000.zip",
+      "bytes": 1887644,
+      "sha256": "2812afb973f8de49cbecfe0a5a6b469760e2e4a770eddb12660b0ce9652d5ea9"
+    }
+  ],
+  "scope": "Public source lock, selected fields only; AEMO is the source author. Full private provenance records are not redistributed."
+}

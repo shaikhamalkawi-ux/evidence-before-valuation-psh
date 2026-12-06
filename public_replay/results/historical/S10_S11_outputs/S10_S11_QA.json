@@ -1,0 +1,190 @@
+{
+  "status": "PASS",
+  "scope": "S10.3 and S11.1 fixed masked point-record replay; not all S10/S11 focal integrals or original verifier test counts. Exact integer arithmetic; recovered original July data.",
+  "checks": [
+    {
+      "check": "PUMP1 compatible days",
+      "actual": 30,
+      "expected": 30,
+      "pass": true
+    },
+    {
+      "check": "PUMP2 compatible days",
+      "actual": 30,
+      "expected": 30,
+      "pass": true
+    },
+    {
+      "check": "SNOWYP compatible days",
+      "actual": 27,
+      "expected": 27,
+      "pass": true
+    },
+    {
+      "check": "SHPUMP compatible days",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "check": "S10 QLD reads",
+      "actual": [
+        57224,
+        50129,
+        54806,
+        48075
+      ],
+      "expected": [
+        57224,
+        50129,
+        54806,
+        48075
+      ],
+      "pass": true
+    },
+    {
+      "check": "S10 QLD initial unresolved",
+      "actual": 624,
+      "expected": 624,
+      "pass": true
+    },
+    {
+      "check": "S10 QLD interpolation errors",
+      "actual": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "check": "S10 QLD correct",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "S10 QLD win/tie/loss",
+      "actual": [
+        173,
+        43,
+        24
+      ],
+      "expected": [
+        173,
+        43,
+        24
+      ],
+      "pass": true
+    },
+    {
+      "check": "S11 NSW reads",
+      "actual": [
+        34699,
+        33608,
+        33451,
+        32074
+      ],
+      "expected": [
+        34699,
+        33608,
+        33451,
+        32074
+      ],
+      "pass": true
+    },
+    {
+      "check": "S11 NSW initial unresolved",
+      "actual": 387,
+      "expected": 387,
+      "pass": true
+    },
+    {
+      "check": "S11 NSW interpolation errors",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "S11 NSW correct",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "S11 NSW win/tie/loss",
+      "actual": [
+        74,
+        56,
+        18
+      ],
+      "expected": [
+        74,
+        56,
+        18
+      ],
+      "pass": true
+    },
+    {
+      "check": "SNOWYP reads",
+      "actual": [
+        24786,
+        23888,
+        23623,
+        22433
+      ],
+      "expected": [
+        24786,
+        23888,
+        23623,
+        22433
+      ],
+      "pass": true
+    },
+    {
+      "check": "SHPUMP reads",
+      "actual": [
+        9913,
+        9720,
+        9828,
+        9641
+      ],
+      "expected": [
+        9913,
+        9720,
+        9828,
+        9641
+      ],
+      "pass": true
+    },
+    {
+      "check": "S32 conflict counts",
+      "actual": [
+        80,
+        69,
+        42,
+        44
+      ],
+      "expected": [
+        80,
+        69,
+        42,
+        44
+      ],
+      "pass": true
+    },
+    {
+      "check": "initial conflicts",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "check": "wrong at non-conflict stops",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    }
+  ],
+  "paths": 1920,
+  "compatible_paths": 1552,
+  "incompatible_paths": 368,
+  "reveal_count": 370732
+}

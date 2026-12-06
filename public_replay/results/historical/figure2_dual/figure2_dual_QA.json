@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "paths": 80,
+  "state_containment_checks": 2489,
+  "counts": {
+    "12": 4088,
+    "24": 2641
+  },
+  "scope": "Second exact integer implementation using dual weighted extrema, same frozen source and centered ranking; not retrieval of original historical plot bytes."
+}
