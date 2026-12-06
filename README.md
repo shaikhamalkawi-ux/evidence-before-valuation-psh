@@ -3,7 +3,7 @@
 ## Public methods update — 6 December 2026
 
 - **[ECON-CERT application — browser demonstrator](docs/index.html)** (download raw HTML and open locally; no login or server required).
-- **[Hosted GitHub Pages application](https://shaikhamalkawi-ux.github.io/evidence-before-valuation-psh/)** — repository Pages activation is required; the standalone HTML is the immediate public fallback.
+- **[Hosted GitHub Pages application](https://shaikhamalkawi-ux.github.io/evidence-before-valuation-psh/)** — GitHub Pages deployment succeeded on 6 December 2026 ([deployment record](https://github.com/shaikhamalkawi-ux/evidence-before-valuation-psh/actions/runs/47641387903)); the standalone HTML remains an offline fallback.
 - **[New public reproducibility companion](public_replay/README.md)**: recovered S9–S14 methods, R47/R47R1 frozen-transfer code, selected derived results, source SHA-256 locks and runnable examples. These are development-stage methods and conditional numerical diagnostics, not a completed empirical economic certificate or an adopted manuscript. Restricted source data and private drafts are not redistributed.
 
 The historical repository contents below describe the earlier public release. They remain intact; this is an additive update. Verify the new files from the repository root with `sha256sum -c public_replay/SHA256SUMS.txt`.
