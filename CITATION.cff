@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "Cite this public repository and its exact Git commit when using the retained code and derived data. The associated ECON-CERT P20E5R4-EP2 manuscript remains under author review; do not invent a journal or Zenodo DOI."
+message: "Cite this public repository and its exact Git commit for the ECON-CERT methods and derived evidence. The associated manuscript remains under author review. No journal or Zenodo DOI is asserted."
 title: "ECON-CERT: evidence before economic attribution in pumped-storage hydropower (Hatta and Wivenhoe)"
 type: software
-version: 0.3.0
-date-released: 2026-11-22
+version: 0.4.0
+date-released: 2026-12-12
 authors:
   - family-names: Malkawi
     given-names: Ghassan
@@ -27,11 +27,11 @@ authors:
     orcid: "https://orcid.org/0009-0008-6484-7936"
 repository-code: "https://github.com/shaikhamalkawi-ux/evidence-before-valuation-psh"
 abstract: >-
-  Versioned reproducibility material for the manuscript Evidence Before Economic
-  Attribution: A Utility-Planning Audit Framework for Hatta and Wivenhoe Pumped
-  Storage. Includes compact Hatta accounting and Wivenhoe market-observation
-  tables and the locked 48-case response-shape audit, without redistribution
-  of complete upstream raw datasets or claims of empirical E4 validation.
+  Versioned reproducibility code and derived evidence for evidence sufficiency and
+  economic decision bounds in pumped-storage hydropower appraisal. Includes
+  retained Hatta and Wivenhoe studies, frozen temporal certification, a fixed-workload
+  comparator, finite-domain proof checks and documentary economic replays. No raw
+  source redistribution, completed empirical attribution or peer-review claim.
 keywords:
   - pumped-storage hydropower
   - utility planning

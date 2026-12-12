@@ -1,6 +1,17 @@
 # ECON-CERT: evidence before economic attribution in pumped-storage hydropower
 
-## Public methods update — 6 December 2026
+## Public methods extension — 12 December 2026
+
+**[R50 reproducibility companion](public_replay/r50/README.md)** — the latest release adds frozen February/August 2026 temporal replay, the post-hoc 747-predicate direct-answer comparator, exact ambiguity and finite mathematical proof checks, Goldendale and Broken Hill economic replays, Ofgem and New Zealand documentary comparisons, and reproducible figure preparation.
+
+- 917,316 defined frozen temporal queries; 914,878 certified by the numerical release; 2,436 exact-payload ambiguity witnesses and two unclassified cases.
+- For the fixed trusted workload, direct answers use 117,202 specified bytes versus 232,634 for the numerical release (49.62% less). The separating witness establishes a limitation of the fixed answer stream for additional queries. This is not universal codec superiority or measured economic savings.
+- 67,445 finite-domain mathematical checks; source-independent tests and expected outputs are linked in the companion.
+- [Data rights and attribution](public_replay/r50/DATA_RIGHTS.md), [source lineage](public_replay/r50/LINEAGE.json), [publication checks](public_replay/r50/PUBLICATION_CHECKS.json), [SHA-256 manifest](public_replay/r50/SHA256SUMS.txt).
+
+Install/use the individual reproduction kits according to their READMEs. The exact upstream inputs must be acquired separately under their provider terms. Private ledgers and drafts are excluded. No scientific or institutional acceptance is implied. The historical public release below remains preserved.
+
+## Earlier public methods update — 6 December 2026
 
 - **[ECON-CERT application — browser demonstrator](docs/index.html)** (download raw HTML and open locally; no login or server required).
 - **[Hosted GitHub Pages application](https://shaikhamalkawi-ux.github.io/evidence-before-valuation-psh/)** — GitHub Pages deployment succeeded on 6 December 2026 ([deployment record](https://github.com/shaikhamalkawi-ux/evidence-before-valuation-psh/actions/runs/47641387903)); the standalone HTML remains an offline fallback.

@@ -20,3 +20,7 @@ The Hatta CSV tables in `data/hatta_derived/` and results in `verification/r26r3
 - AEMO MMS data model: https://visualisations.aemo.com.au/aemo/nemweb/MMSDataModelReport/Electricity/MMS%20Data%20Model%20Report_files/MMS_128.htm
 - AEMO NEMWeb archive: https://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2025/
 - OECD ICIO source route (original archive absent): https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2025/2016-2022_SML.zip
+
+## R50 methods extension (12 December 2026)
+
+See [R50 data rights and attribution](public_replay/r50/DATA_RIGHTS.md). The extension includes original code, synthetic fixtures, limited public factual fields, source locks and derived outputs. It does not distribute raw archives, third-party report PDFs, private ledgers, draft manuscripts or private correspondence. The repository MIT license applies to original code only; each upstream source retains its own terms.
