@@ -1,5 +1,11 @@
 # ECON-CERT: evidence before economic attribution in pumped-storage hydropower
 
+## Decision Explorer v0.4.0 — 12 December 2026
+
+**[Open the current application](https://shaikhamalkawi-ux.github.io/evidence-before-valuation-psh/)** · [Standalone HTML](docs/index.html) · [Excel input example](docs/ECON_CERT_Input_Example.xlsx) · [English user guide](docs/ECON_CERT_APPLICATION.md) · [Application QA and tests](public_replay/app_v040/README.md).
+
+The English-only, self-contained interface offers six guided tasks, local Excel/CSV import, embedded workbook download, local reports, and the R50 temporal decision laboratory with an exact-integer browser port. The frozen results and source-backed research kits are unchanged. Offline browser-content QA and synthetic parity (50 traces, 150 byte-identical payloads and 74,700 query-bound/status comparisons) are documented; no new raw-source experiment is claimed. Direct file navigation was blocked in the original test environment; use a current Chrome or Edge browser. Earlier application versions remain under `docs/archive/v020` and `docs/practice-v031`.
+
 ## Public methods extension — 12 December 2026
 
 **[R50 reproducibility companion](public_replay/r50/README.md)** — the latest release adds frozen February/August 2026 temporal replay, the post-hoc 747-predicate direct-answer comparator, exact ambiguity and finite mathematical proof checks, Goldendale and Broken Hill economic replays, Ofgem and New Zealand documentary comparisons, and reproducible figure preparation.

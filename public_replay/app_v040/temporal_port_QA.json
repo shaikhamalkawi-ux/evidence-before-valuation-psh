@@ -1,0 +1,10 @@
+{
+  "status": "PASS_SYNTHETIC_PORT_PARITY",
+  "traces": 50,
+  "serialized_payloads_compared": 150,
+  "window_bound_and_decision_comparisons": 74700,
+  "query_count_per_trace": 747,
+  "scope": "50 synthetic integer traces, including zero-domain, exact palette/RLE, cumulative and offset cases; no raw-source or witness-search replay. Each payload is byte-identical; each registered-query bound/status matches the retained Python scalar decoder.",
+  "python_codec_sha256": "53d4113c82a77fc5e473b015c4efbb4b4392ef31be0070a6319b975a885f0ae9",
+  "direct_baseline_sha256": "86218cd41dd05eab8bee24e2057bffb050403c04034895bb262a99a27e3a4f0b"
+}
