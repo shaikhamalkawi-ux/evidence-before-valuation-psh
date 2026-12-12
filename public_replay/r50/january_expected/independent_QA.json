@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "independent_PLA_query_checks": 482562,
+  "independent_verified_new_witnesses": 2133,
+  "days_read": 930,
+  "same_payload_exact_bytes": true,
+  "checked_pla_day_counts": 930,
+  "remaining_query_status": "CERTIFIED_AFFIRMATIVE_FULL_FIBER_RELAXATION",
+  "last_relaxed_lower_bound": 97446792,
+  "finite_exact_checks_scope": "Independent raw parser and byte serialization of new witnesses; PLA payloads, exact error ceilings, all defined query decisions and aggregate counts independently reimplemented."
+}

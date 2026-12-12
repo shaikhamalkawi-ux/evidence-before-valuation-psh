@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "cohort_days": 930,
+  "containment_checks": 482562,
+  "new_nonconstant_witnesses": 2133,
+  "new_witness_units": 25,
+  "new_outside_BRAEMAR5": 2130,
+  "new_witness_days": 260,
+  "new_by_unit": {
+    "ADPPV1": 1,
+    "AGLHAL": 5,
+    "ARWF1": 68,
+    "BANGOWF1": 55,
+    "BANGOWF2": 39,
+    "BANN1": 13,
+    "BARCALDN": 1,
+    "BARRON-1": 1207,
+    "BASTYAN": 254,
+    "BERYLSF1": 10,
+    "BLUEGSF1": 12,
+    "BLUFF1": 27,
+    "BOCORWF1": 54,
+    "BRAEMAR1": 1,
+    "BRAEMAR5": 3,
+    "BW01": 66,
+    "CHILDSF1": 18,
+    "CLARESF1": 32,
+    "CLERMSF1": 26,
+    "CTHLWF1": 84,
+    "DARTM1": 10,
+    "ER01": 36,
+    "GRANWF1": 93,
+    "SNOWYP": 8,
+    "TUMUT3": 10
+  },
+  "previous_nonconstant": 848,
+  "previous_constant": 14940,
+  "updated_proven": 17921,
+  "remaining_unclassified": 1,
+  "unclassified_by_status": {
+    "NO_WITNESS": 1
+  },
+  "baseline_unchanged": true,
+  "pla": {
+    "all": {
+      "days": 930,
+      "positive_days": 646,
+      "queries": 482562,
+      "payload_bytes": 122378,
+      "pla_resolved": 461879,
+      "cumulative_resolved": 464640,
+      "pla_wins": 57,
+      "ties": 104,
+      "cumulative_wins": 485
+    },
+    "positive_nonconstant": {
+      "days": 626,
+      "positive_days": 626,
+      "queries": 467622,
+      "payload_bytes": 118314,
+      "pla_resolved": 446939,
+      "cumulative_resolved": 464640,
+      "pla_wins": 37,
+      "ties": 104,
+      "cumulative_wins": 485
+    },
+    "positive_constant": {
+      "days": 20,
+      "positive_days": 20,
+      "queries": 14940,
+      "payload_bytes": 3780,
+      "pla_resolved": 14940,
+      "cumulative_resolved": 0,
+      "pla_wins": 20,
+      "ties": 0,
+      "cumulative_wins": 0
+    }
+  },
+  "scope": "Retrospective post-hoc comparator and witness extension on frozen Jan 2026 traces; not a replication of a published PLA algorithm; unsuccessful searches remain unclassified. No raw records released."
+}

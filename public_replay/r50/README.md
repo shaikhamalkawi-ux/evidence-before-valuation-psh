@@ -37,3 +37,13 @@ Then from `fixed_workload/`, run `python run_local.py /path/to/raw /path/to/resu
 ## Integrity and attribution
 
 Verify the public tree from this directory using `sha256sum -c SHA256SUMS.txt`. Use the exact Git commit identifier in citations. The manifest covers the public files rather than the unmodified private archives. Source rights, exclusions and attribution are in [DATA_RIGHTS.md](DATA_RIGHTS.md). The full empirical replay was previously executed on source-locked evidence; publication does not constitute a fresh full-archive run or a peer-review acceptance.
+
+## Additional source-bounded reproducibility material — 12 December 2026
+
+- [January development replay](../r49/README.md) preserves the original R49 code and pilot. [January expected outputs](january_expected/) provide the archived classification, numerical summary and Hatta/Purulia decision calculations without duplicating the original code. These are development/conditional results, not new empirical validation.
+- [February/August expected outputs](temporal_holdout/expected/) include the retained independent verifier summaries and final result. The two unclassified queries remain unclassified.
+- [Strict reference builder](fixed_workload/prepare_reference.py) checks the four regenerated ledger byte counts and SHA-256 hashes against the archived expectations before constructing a local reference ZIP. It intentionally fails closed on any mismatch; keep detailed ledgers local. Usage: `python prepare_reference.py /path/to/results /path/to/reference.zip`. The original frozen direct-answer comparator is unchanged.
+- [EP1 portable figure replay](ep1_figure_replay/README.md) provides original and revised author-generated vector figures, fixtures, a path-only adapter, and the archived fidelity result. Run `python figure_edit.py` from that directory after installing the documented scientific/graphics dependencies. The changes are presentation-only.
+- [Additional local package QA](ADDITIONAL_LOCAL_RELEASE_QA.json) records nine passing test groups and eleven byte-identical archived output comparisons for the separately assembled public staging copy. Some packaging paths differ from this repository; this record is not a fresh end-to-end run on the GitHub tree. [Additional provenance](ADDITIONAL_PUBLICATION_LINEAGE.json) identifies added files and archive lineage.
+
+The existing public replay directories, historical evidence and scientific results are retained. Raw upstream archives, source PDFs, private manuscripts and detailed witness ledgers are not redistributed.

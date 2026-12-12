@@ -1,0 +1,105 @@
+{
+  "scope": "Additive public synchronization; no new empirical analysis or manuscript release.",
+  "indexed_source_sha256": "76398fb1f46d283c4edefe130714edca2562176d0751f3bfbe5454d8c4eb89c9",
+  "original_archives": {
+    "temporal_holdout": {
+      "archive": "R50R1_Code_Only_Replay.zip",
+      "sha256": "3db1e8c5e4a978a03f9359b3e86758ba2b3875d326902702437402e2c2489b67",
+      "member_count": 16
+    },
+    "fixed_workload": {
+      "archive": "Fixed_Workload_Answer_Replay.zip",
+      "sha256": "90555d5e249f93358dc7845de1e4e2a301ebef07cb299b0f67a55bae305227b5",
+      "member_count": 11
+    },
+    "january_development": {
+      "archive": "R49_Code_Only_Replay_Candidate.zip",
+      "sha256": "31c5623782f77eaa36a159d8ec9e5ed999bc188f29b93613b846f0b99ce7f9e7",
+      "member_count": 11
+    }
+  },
+  "figure_scope": "EP1 author-generated vector fixtures; portable path-only adapter; archived fidelity result.",
+  "added_members": [
+    {
+      "path": "public_replay/r50/ADDITIONAL_LOCAL_RELEASE_QA.json",
+      "sha256": "11c2fa68769b756b2b37114d2b37d434399e1f26179c3f4f1f26b86a9e90d2af"
+    },
+    {
+      "path": "public_replay/r50/ep1_figure_replay/README.md",
+      "sha256": "c8b9d5310d0c1e15f87c0d8c7b76b91eead12f68bd3a6c94ff7b0b2ec0d191e5"
+    },
+    {
+      "path": "public_replay/r50/ep1_figure_replay/figure_edit.json",
+      "sha256": "340bf2edbe8b4cbb8a3242a4d6382522a1dcedd2be20071fb32d44cef2d32243"
+    },
+    {
+      "path": "public_replay/r50/ep1_figure_replay/figure_edit.py",
+      "sha256": "ae94c35c7f34e722e0c5ae042dd3602e360a42d23f43776884328a1906965eb3"
+    },
+    {
+      "path": "public_replay/r50/fixed_workload/prepare_reference.py",
+      "sha256": "d0bc3b6c7a41ec7f0b3deaa37703710f5d56c1ce5a3c2766ec2e19cd541db8e4"
+    },
+    {
+      "path": "public_replay/r50/january_expected/FINAL_R49_CLASSIFICATION.json",
+      "sha256": "9c2f2377c790ffd264abd861885e75934e043e1a4eaada36feca9af7fb133b93"
+    },
+    {
+      "path": "public_replay/r50/january_expected/Hatta_value_threshold_grid.csv",
+      "sha256": "cfc7ebcf201d6f431c15d7240a4ea2afb254e143393008e323c641fb95d6b351"
+    },
+    {
+      "path": "public_replay/r50/january_expected/Hatta_value_threshold_summary.csv",
+      "sha256": "2dca6a008f6d801ee17af42a73d5d3c9ea2f3fd117db9d5badab13e4bebc710a"
+    },
+    {
+      "path": "public_replay/r50/january_expected/Purulia_historical_decision.csv",
+      "sha256": "37a16a94dc6f4978aa5ffd6d325ab729bc265c6e70dfb7523fabb57bdbe490ff"
+    },
+    {
+      "path": "public_replay/r50/january_expected/economics_QA.json",
+      "sha256": "64482af9f20e5f283b1ef0c88444794180e5a6eec938d124134f53159ffbdbf3"
+    },
+    {
+      "path": "public_replay/r50/january_expected/independent_QA.json",
+      "sha256": "94c4815f2f8c2ed1596a997e8cbac164dfb4598bd502a1d37c372f0906edbe11"
+    },
+    {
+      "path": "public_replay/r50/january_expected/summary.json",
+      "sha256": "13b113dce81e50d06fa6fa0bc6c2ec5f09777e63f2562afd6b2805bdc1779811"
+    },
+    {
+      "path": "public_replay/r50/temporal_holdout/expected/2026-02_local_independent_QA.json",
+      "sha256": "5ee9b16d82d7c786bd83bc7ee4650ca2c5c768a6a9ac2768ae4777877f437b95"
+    },
+    {
+      "path": "public_replay/r50/temporal_holdout/expected/2026-08_local_independent_QA.json",
+      "sha256": "2cbcd9e5917792a77a274a26283ae60c2b3a026a1ead1f2139f29f12e801904a"
+    },
+    {
+      "path": "public_replay/r50/temporal_holdout/expected/FINAL_R50_RESULTS.json",
+      "sha256": "c9f95fb38a25dd05554e0d56437961c6daf2852801bfffc73e30faa4648cead5"
+    },
+    {
+      "path": "public_replay/r50/ep1_figure_replay/original_figures/main/figure2_recomputed.pdf",
+      "sha256": "934d91bc6fd75ba17bf3da58de7972fc40426ba16231d691f4629264fcf4febf"
+    },
+    {
+      "path": "public_replay/r50/ep1_figure_replay/original_figures/supp/figures/wivenhoe_signals.pdf",
+      "sha256": "b3ec553e3c2507460b9ddda7b73c8bd48607ce550b2302d743f1edf390d2b691"
+    },
+    {
+      "path": "public_replay/r50/ep1_figure_replay/revised_figures/main/figure2_recomputed.pdf",
+      "sha256": "daff36cef5e8469acb91eb7a39b3226cfbea8b37e29b6d22cce689c823f75bed"
+    },
+    {
+      "path": "public_replay/r50/ep1_figure_replay/revised_figures/supp/figures/wivenhoe_signals.pdf",
+      "sha256": "8994abfe3f8f3cdd4f87ac6dcd40cc2d588c8ec31e9a71e60d87b9a540f331ab"
+    },
+    {
+      "path": "public_replay/r50/ep1_figure_replay/visual_inputs/figure4_original_panels.pdf",
+      "sha256": "d463361239ef3c97f2ca8f6c9043b5094cccf123c1515716552c1ffe821a3293"
+    }
+  ],
+  "staging_qa": "ADDITIONAL_LOCAL_RELEASE_QA.json records separately assembled package smoke checks."
+}

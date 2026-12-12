@@ -1,0 +1,119 @@
+{
+  "scope": "Public-package synchronization, not a new scientific validation. Executed original replay/synthetic/visual QA in disposable local copy; real upstream raw-source and original document extractions were not rerun.",
+  "local_test_groups": {
+    "fixed_workload": {
+      "exit_code": 0,
+      "byte_comparisons": {
+        "audit/fixed_workload_collision.json": {
+          "exists": true,
+          "sha256_matches_archived": true
+        }
+      },
+      "scope": "existing script / reproduction smoke check, not new empirical source-backed experiment",
+      "status": "PASS"
+    },
+    "proof_stress": {
+      "exit_code": 0,
+      "byte_comparisons": {
+        "math_checks.json": {
+          "exists": true,
+          "sha256_matches_archived": true
+        }
+      },
+      "scope": "existing script / reproduction smoke check, not new empirical source-backed experiment",
+      "status": "PASS"
+    },
+    "broken_hill": {
+      "exit_code": 0,
+      "byte_comparisons": {
+        "replay_results.json": {
+          "exists": true,
+          "sha256_matches_archived": true
+        },
+        "decision_frontier.csv": {
+          "exists": true,
+          "sha256_matches_archived": true
+        },
+        "derived_before_target_comparison.json": {
+          "exists": true,
+          "sha256_matches_archived": true
+        }
+      },
+      "scope": "existing script / reproduction smoke check, not new empirical source-backed experiment",
+      "status": "PASS"
+    },
+    "goldendale": {
+      "exit_code": 0,
+      "byte_comparisons": {
+        "reproduced/decision_frontiers.csv": {
+          "exists": true,
+          "sha256_matches_archived": true
+        },
+        "reproduced/QA.json": {
+          "exists": true,
+          "sha256_matches_archived": true
+        }
+      },
+      "scope": "existing script / reproduction smoke check, not new empirical source-backed experiment",
+      "status": "PASS"
+    },
+    "temporal_holdout": {
+      "exit_code": 0,
+      "byte_comparisons": {},
+      "scope": "existing script / reproduction smoke check, not new empirical source-backed experiment",
+      "status": "PASS"
+    },
+    "january_development": {
+      "exit_code": 0,
+      "byte_comparisons": {
+        "release/Hatta_value_threshold_grid.csv": {
+          "exists": true,
+          "sha256_matches_archived": true
+        },
+        "release/Hatta_value_threshold_summary.csv": {
+          "exists": true,
+          "sha256_matches_archived": true
+        },
+        "release/Purulia_historical_decision.csv": {
+          "exists": true,
+          "sha256_matches_archived": true
+        },
+        "release/economics_QA.json": {
+          "exists": true,
+          "sha256_matches_archived": true
+        }
+      },
+      "scope": "existing script / reproduction smoke check, not new empirical source-backed experiment",
+      "status": "PASS"
+    },
+    "visual_replay": {
+      "exit_code": 0,
+      "byte_comparisons": {},
+      "scope": "existing script / reproduction smoke check, not new empirical source-backed experiment",
+      "status": "PASS"
+    },
+    "legend_replay": {
+      "exit_code": 0,
+      "byte_comparisons": {},
+      "scope": "existing script / reproduction smoke check, not new empirical source-backed experiment",
+      "status": "PASS"
+    },
+    "ep1_figure_replay": {
+      "exit_code": 0,
+      "byte_comparisons": {},
+      "scope": "existing script / reproduction smoke check, not new empirical source-backed experiment",
+      "status": "PASS"
+    }
+  },
+  "passed_groups": 9,
+  "exact_archived_output_matches": 11,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "PyMuPDF": "1.26.7",
+    "matplotlib": "3.10.8",
+    "Pillow": "12.3.0"
+  },
+  "archive_manifests": "EP1 source 19/19 verified; retained nested manifest entries checked against original bytes. All selected public copies verified against archived members except documented adapters and locator/packaging changes."
+}

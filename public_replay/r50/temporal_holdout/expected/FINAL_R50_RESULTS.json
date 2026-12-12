@@ -1,0 +1,39 @@
+{
+  "status": "COMPUTATIONAL_PASS_AUTHOR_REVIEW_CANDIDATE",
+  "months": [
+    "2026-02",
+    "2026-08"
+  ],
+  "admitted_unit_days": 1770,
+  "point_records": 509760,
+  "positive_days": 1228,
+  "zero_days": 542,
+  "constant_positive_days": 44,
+  "defined_queries": 917316,
+  "undefined_queries": 404874,
+  "specified_payload_bytes_per_method": 232634,
+  "resolution_counts": {
+    "cum5": 877891,
+    "ind10": 836197,
+    "pla18": 876014,
+    "offset_exact_first": 914878
+  },
+  "gain_loss": [
+    37081,
+    94
+  ],
+  "nonconstant_abstentions": [
+    6557,
+    2438
+  ],
+  "new_fiber_classification": {
+    "AMBIGUOUS": 2436,
+    "UNCLASSIFIED": 2
+  },
+  "old_fiber_classification": {
+    "AMBIGUOUS": 39423,
+    "AFFIRMATIVE": 2
+  },
+  "source_and_protocol": "Official four ZIPs and both listings hash/CRC/size checked, executed notebook source cells and 13 code files byte-identical to frozen kit. Prior-use screen bounded, no absolute confirmation.",
+  "scope": "Not field validation. Two queries remain unclassified; original R49 and Jan pilot unchanged. No new price-weighted result."
+}

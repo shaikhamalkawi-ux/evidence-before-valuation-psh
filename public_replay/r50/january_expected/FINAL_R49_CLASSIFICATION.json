@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "original_frozen_abstentions": 17922,
+  "constant_ambiguity": 14940,
+  "nonconstant_ambiguity": 2981,
+  "necessary_abstentions": 17921,
+  "certified_affirmative_with_stronger_bound": 1,
+  "unclassified": 0,
+  "original_frozen_decoder_resolved": 464640,
+  "scope": "The search-only summary.json reports one unclassified before the independent last-query proof; this is the integrated final classification."
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS_INDEPENDENT_EXECUTION",
+  "month": "2026-02",
+  "defined_query_checks": 1765908,
+  "payload_checks": 3360,
+  "admitted_days": 840,
+  "summary_rows_checked": 296,
+  "coverage_rows": 840,
+  "fiber_classification": {
+    "cum5": {
+      "AMBIGUOUS": 17867,
+      "AFFIRMATIVE": 1
+    },
+    "offset_exact_first": {
+      "AMBIGUOUS": 1279
+    }
+  },
+  "note": "No result promoted; unclassified cases retained; no physical counterfactual."
+}

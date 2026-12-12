@@ -1,0 +1,15 @@
+{
+  "main_figure_4": {
+    "data": "same locked width values and exact same vector plot paths",
+    "text_tokens": "identical",
+    "change": "offset value labels away from connecting line",
+    "status": "PASS vector and text lock"
+  },
+  "supp_figure_S1": {
+    "data": "unchanged vector visible region",
+    "crop_y_points": 28,
+    "pixel_parity_at_144dpi": true,
+    "change": "remove redundant top heading; caption carries year and scope",
+    "status": "PASS cropped-region pixel equality"
+  }
+}

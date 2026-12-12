@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "threshold_grid": 240,
+  "strict_sign_and_fraction_checks": 1680,
+  "purulia_rows": [
+    {
+      "year": "2008-09",
+      "net_generation_GWh": "652.36",
+      "cost_INR_per_kWh": "5.04",
+      "low_reference_tariff": "3.58",
+      "high_reference_tariff": "5.90",
+      "mid_reference_tariff": "4.74",
+      "lower_margin_million_INR": "-952.4456",
+      "upper_margin_million_INR": "561.0296",
+      "midpoint_margin_million_INR": "-195.7080",
+      "scope": "historical_reference_tariff_screen_not_observed_procurement_savings"
+    },
+    {
+      "year": "2009-10",
+      "net_generation_GWh": "852.36",
+      "cost_INR_per_kWh": "4.69",
+      "low_reference_tariff": "3.68",
+      "high_reference_tariff": "5.90",
+      "mid_reference_tariff": "4.79",
+      "lower_margin_million_INR": "-860.8836",
+      "upper_margin_million_INR": "1031.3556",
+      "midpoint_margin_million_INR": "85.2360",
+      "scope": "historical_reference_tariff_screen_not_observed_procurement_savings"
+    }
+  ],
+  "scenario_only": true
+}

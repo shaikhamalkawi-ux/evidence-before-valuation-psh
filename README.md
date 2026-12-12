@@ -15,6 +15,8 @@ Install/use the individual reproduction kits according to their READMEs. The exa
 
 [January 2026 original code, exact-payload witness extension and retrospective offset-invariant pilot](public_replay/r49/README.md): 482,562 defined queries, 17,921 necessary abstentions for the original cumulative encoder (one additional stronger sign certificate), and 1,170 necessary abstentions after the final retrospective pilot. Original Python scripts, source hashes, retained aggregate results and a local input-packaging helper are included. January development is not the frozen later-month transfer; private row-level ledgers and source archives are excluded.
 
+The [additional R50 publication material](public_replay/r50/README.md#additional-source-bounded-reproducibility-material--12-december-2026) includes archived January/holdout expectations, a strict reference builder and the portable EP1 figure replay.
+
 ## Earlier public methods update — 6 December 2026
 
 - **[ECON-CERT application — browser demonstrator](docs/index.html)** (download raw HTML and open locally; no login or server required).
