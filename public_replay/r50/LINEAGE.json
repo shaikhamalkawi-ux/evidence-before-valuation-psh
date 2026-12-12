@@ -1,0 +1,92 @@
+{
+  "journal_candidate_sha256": "78e47b212c38df7e0cabe004ab7ab1ef1ed77bb1d4687ced67fd8a3c77a65382",
+  "parallel_editorial_candidate_sha256": "76398fb1f46d283c4edefe130714edca2562176d0751f3bfbe5454d8c4eb89c9",
+  "original_kits": [
+    {
+      "source_kit": "R50R1_Code_Only_Replay.zip",
+      "sha256": "3db1e8c5e4a978a03f9359b3e86758ba2b3875d326902702437402e2c2489b67",
+      "public_directory": "temporal_holdout",
+      "same_in_parallel_EP1": true
+    },
+    {
+      "source_kit": "Fixed_Workload_Answer_Replay.zip",
+      "sha256": "90555d5e249f93358dc7845de1e4e2a301ebef07cb299b0f67a55bae305227b5",
+      "public_directory": "fixed_workload",
+      "same_in_parallel_EP1": true
+    },
+    {
+      "source_kit": "Mathematical_Proof_Stress_Checks.zip",
+      "sha256": "15c7f4bf1130e7aac7c706844ba59c39730167cafd436ad272331d560b63766c",
+      "public_directory": "proof_checks",
+      "same_in_parallel_EP1": true
+    },
+    {
+      "source_kit": "Goldendale_Regulatory_Replay_Code.zip",
+      "sha256": "70f8172dd635518368373f8e965aa1b5ce9556c866332c33a41ac8eace8b76c7",
+      "public_directory": "goldendale",
+      "same_in_parallel_EP1": true
+    },
+    {
+      "source_kit": "Institutional_Decision_Replay_Code.zip",
+      "sha256": "5c947aa5fdabe9a23288757ad4a4598105773e8a61b2364134a1a2d48a044ceb",
+      "public_directory": "broken_hill",
+      "same_in_parallel_EP1": true
+    },
+    {
+      "source_kit": "NZ_Battery_Replay.zip",
+      "sha256": "a25db13691ef533588141e714d5b00307aa9687cdb6b505c409083a0b9f92f5a",
+      "public_directory": "nz_battery",
+      "same_in_parallel_EP1": true
+    },
+    {
+      "source_kit": "Ofgem_Two_Vintage_Replay.zip",
+      "sha256": "5a41cf0d71fdc4442cbad6e5959022d3c00bdbb9af55b33bc7ad38c60ca4a59a",
+      "public_directory": "ofgem",
+      "same_in_parallel_EP1": true
+    },
+    {
+      "source_kit": "Visual_Replay.zip",
+      "sha256": "33263eecd803fef7f9f73bff4a7f8a96a3200eec3ed730c729d087c602fab099",
+      "public_directory": "visual_replay",
+      "same_in_parallel_EP1": true
+    },
+    {
+      "source_kit": "Legend_Relocation_Replay.zip",
+      "sha256": "75c5a13ed3f4ca80cf694e1da3174f72beffd524c41a8b83c6acdaa0d68a1f0e",
+      "public_directory": "legend_replay",
+      "same_in_parallel_EP1": true
+    },
+    {
+      "source_kit": "Figure_Presentation_Addendum.zip",
+      "sha256": "9aa09f8e00f8b838fcf64fc34474e7b21e07416fc0d4186916054887a7c0ace9",
+      "public_directory": "figure_addendum",
+      "same_in_parallel_EP1": false
+    }
+  ],
+  "public_packaging_changes": [
+    {
+      "path": "temporal_holdout/FROZEN_LINEAGE.json",
+      "change": "Removed internal directory paths from provenance; preserved hashes."
+    },
+    {
+      "path": "temporal_holdout/README_FIRST.md",
+      "change": "Updated publication/reproduction wording only."
+    },
+    {
+      "path": "fixed_workload/README_R50R17.md",
+      "change": "Updated publication/reproduction wording only."
+    },
+    {
+      "path": "ofgem/source_register.csv",
+      "change": "Removed private Drive link column only; official source URLs and hashes retained."
+    },
+    {
+      "path": "visual_replay/inputs/S11_source.tex",
+      "change": "Minimal factual input surrogate for visual assertion; private section TeX withheld."
+    },
+    {
+      "path": "visual_replay/inputs/Ofgem_Two_Vintage_Replay.zip",
+      "change": "Repackaged source-identical public data/results and redacted register; no scientific change."
+    }
+  ]
+}

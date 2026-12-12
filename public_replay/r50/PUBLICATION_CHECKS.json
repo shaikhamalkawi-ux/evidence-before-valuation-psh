@@ -1,0 +1,51 @@
+{
+  "scope": "Local source-independent checks only; no raw source replay in this publication step.",
+  "tests": [
+    {
+      "kit": "proof_checks",
+      "exit": 0,
+      "byte_parity": {
+        "math_checks.json": true
+      },
+      "stdout_tail": "{\n  \"scope\": \"synthetic finite-domain checks; no empirical results or code performance claim\",\n  \"seed\": 20261211,\n  \"counts\": {\n    \"event_count_feasible_margins\": 1244,\n    \"capped_allocation_grid\": 3456,\n    \"signed_summary_extrema\": 400,\n    \"window_prefix_extrema\": 3400,\n    \"signed_prefix_suffix_extrema\": 400,\n    \"exact_preimage_groups\": 495,\n    \"preimage_query_classifications\": 4950,\n    \"offset_identity\": 53100\n  },\n  \"total\": 67445,\n  \"status\": \"PASS\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "kit": "fixed_workload",
+      "exit": 0,
+      "byte_parity": {
+        "fixed_workload_collision.json": true
+      },
+      "stdout_tail": "{'scope': 'synthetic exact integer witness for an extra proportional-share query of 3 samples; no new archive evaluation', 'known_queries': 747, 'direct_payloads_identical': True, 'all_known_answers_affirmative': True, 'direct_bytes_each': 95, 'extra_window_start': 0, 'extra_window_length': 3, 'contrast_x': 288, 'contrast_y': -288, 'hybrid_mode': 'palette', 'hybrid_payloads_distinct': True, 'hybrid_bytes_each': 189, 'lossless_decoding_exact': True}\n",
+      "stderr_tail": ""
+    },
+    {
+      "kit": "broken_hill",
+      "exit": 0,
+      "byte_parity": {
+        "derived_before_target_comparison.json": true,
+        "replay_results.json": true,
+        "decision_frontier.csv": true
+      },
+      "stdout_tail": "point excludes positive margin\",\n    \"within_five_percent upper endpoint guarantees positive margin\",\n    \"full unique top option at all rounding-compatible points\",\n    \"none unique top option at all rounding-compatible points\",\n    \"diesel comparator remains strongest fixed rival\",\n    \"strict ordering flips\",\n    \"full funding lower gap\",\n    \"no funding upper gap\",\n    \"central scenario sign positive\",\n    \"low scenario sign negative\",\n    \"strict published threshold contained\",\n    \"tolerance published threshold contained\",\n    \"full reported rank matched\",\n    \"none reported rank matched\",\n    \"joint witness endpoint a in box\",\n    \"joint witness endpoint b in box\",\n    \"joint witness comparator in box\",\n    \"joint witness strict root\",\n    \"joint witness tolerance root\",\n    \"analytic-corner agreement 1\",\n    \"analytic-corner agreement 19/20\",\n    \"1000 rational box stress points, both rules\"\n  ],\n  \"check_count\": 31,\n  \"stress_point_count\": 1000,\n  \"stress_rule_checks\": 2000\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "kit": "goldendale",
+      "exit": 0,
+      "byte_parity": {
+        "results/decision_frontiers.csv": true,
+        "results/QA.json": true
+      },
+      "stdout_tail": "{\n  \"scope\": \"retrospective published modeled comparisons, no empirically calibrated error set\",\n  \"named_checks_passed\": 47,\n  \"rectangle_corner_checks\": 1764,\n  \"binding_record\": \"License_conditioned\",\n  \"strict_rule\": \"d + (C/A) u < 1-C/A\",\n  \"no_actual_field_validation\": true,\n  \"comparator_assembly\": \"HOLD; 1000 and 100 MW source scales named for 1200 MW, multiplicity and aggregation not specified\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "kit": "temporal_holdout",
+      "exit": 0,
+      "byte_parity": {},
+      "stdout_tail": "CUTION', 'month': '2026-02', 'defined_query_checks': 14940, 'payload_checks': 24, 'admitted_days': 6, 'summary_rows_checked': 188, 'coverage_rows': 840, 'fiber_classification': {'cum5': {'AMBIGUOUS': 2252}, 'offset_exact_first': {'AMBIGUOUS': 40}}, 'note': 'No result promoted; unclassified cases retained; no physical counterfactual.'}\n{\n  \"status\": \"PASS_SYNTHETIC_ONLY\",\n  \"patterns\": 6,\n  \"comparator_query_checks\": 14940,\n  \"pipeline_fixture\": {\n    \"status\": \"PASS_INDEPENDENT_EXECUTION\",\n    \"month\": \"2026-02\",\n    \"defined_query_checks\": 14940,\n    \"payload_checks\": 24,\n    \"admitted_days\": 6,\n    \"summary_rows_checked\": 188,\n    \"coverage_rows\": 840,\n    \"fiber_classification\": {\n      \"cum5\": {\n        \"AMBIGUOUS\": 2252\n      },\n      \"offset_exact_first\": {\n        \"AMBIGUOUS\": 40\n      }\n    },\n    \"note\": \"No result promoted; unclassified cases retained; no physical counterfactual.\"\n  },\n  \"note\": \"Fabricated MMS fixtures, no real holdout source acquired or result asserted.\"\n}\n",
+      "stderr_tail": ""
+    }
+  ]
+}

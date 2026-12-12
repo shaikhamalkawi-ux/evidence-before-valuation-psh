@@ -1,0 +1,74 @@
+project,source_name,technology,region,capacity_mw,duration_h,first_operation,rank,score,monetised_score,nonmonetised_score,EA_page,FA_page,FA_source_name,submitted_FA_raw,assessed_FA_raw,assessed_FA,submitted_FA,selected,selection_page
+Loch Kemp Storage,Loch Kemp Storage,PSH,N_Scotland,660,22.3,2030,1,180.12,100.00,80.12,34,47,Loch Kemp Storage,Above,Above,Above,Above,1,13
+Coire Glas,Coire Glas,PSH,N_Scotland,1440,32,2033,2,170.39,77.49,92.90,34,47,Coire Glas,Above,Above,Above,Above,1,13
+TeesCAES,TeesCAES,CAES,NE_England,50,30,2029,3,118.20,25.97,92.23,34,47,TeesCAES,Above,Above,Above,Above,1,13
+Earba PSH,Earba PSH,PSH,N_Scotland,1800,15,2033,4,112.09,53.15,58.93,34,47,Earba PSH,Above,Above,Above,Above,1,13
+Field Netherton,Field Netherton,Li-ion BESS,N_Scotland,400,16.3,2030,5,102.16,39.26,62.89,34,47,Field Netherton,Above,Above,Above,Above,1,13
+Field New Deer,Field New Deer,Li-ion BESS,N_Scotland,400,18.03,2030,6,101.44,38.26,63.17,34,47,Field New Deer,Above,Above,Above,Above,1,13
+Field Rigifa,Field Rigifa,Li-ion BESS,N_Scotland,200,18.03,2030,7,95.27,27.90,67.37,34,47,Field Rigifa,Above,Above,Above,Above,1,13
+Field Fyrish,Field Fyrish,Li-ion BESS,N_Scotland,200,16.5,2030,8,94.04,32.37,61.67,34,47,Field Fyrish,Above,Above,Above,Above,1,13
+Field Long Stratton,Field Long Stratton,Li-ion BESS,E_England,400,16.05,2033,9,93.06,31.62,61.44,34,47,Field Long Stratton,Above,Above,Above,Above,1,13
+Hunterston,Hunterston,LAES/BESS,S_Scotland,300,8,2030,10,84.77,0.00,84.77,34,49,Hunterston,Above,Below,Below,Above,0,13
+Killingholme 1,Killingholme 1,LAES/BESS,E_Midlands,300,8,2030,11,77.80,0.88,76.92,34,49,Killingholme 1,Above,Below,Below,Above,0,13
+East Claydon Storage,East Claydon Storage,Li-ion BESS,E_England,500,12,2030,12,75.91,27.55,48.36,34,47,East Claydon Storage,Above,Above,Above,Above,1,13
+Kincardine,Kincardine,Li-ion BESS,S_Scotland,145,8,2029,13,73.35,54.46,18.89,34,47,Kincardine,Above,Above,Above,Above,0,13
+Ocker Hill BESS,Ocker Hill BESS,Li-ion BESS,W_Midlands,145,8,2029,14,73.27,44.94,28.33,34,47,Ocker Hill BESS,Above,Above,Above,Above,1,13
+Sundon Storage,Sundon Storage,Li-ion BESS,E_England,500,8,2030,15,72.14,25.19,46.95,34,47,Sundon Storage,Above,Above,Above,Above,1,13
+Drakelow (Innova),Drakelow (Innova),Li-ion BESS,W_Midlands,385,8.7,2030,16,70.96,20.70,50.26,34,47,Drakelow (Innova),Above,Above,Above,Above,1,13
+Frontier Legacy,Frontier Legacy,VFB/Zn,N_Wales,65,8,2029,17,69.32,30.57,38.75,34,49,Frontier Legacy,Above,Below,Below,Above,1,13
+Springwell,Springwell,Li-ion BESS,E_Midlands,400,11.1,2030,18,69.12,27.44,41.68,34,47,Springwell,Above,Above,Above,Above,1,13
+Thornton BESS 2,Thornton BESS 2,Li-ion BESS,E_Midlands,100,11.11,2029,19,67.58,42.76,24.82,34,47,Thornton BESS 2,Above,Above,Above,Above,1,13
+Neilston BESS 3,Neilston BESS 3,Li-ion BESS,S_Scotland,300,11.22,2030,20,66.96,34.01,32.95,34,47,Neilston BESS 3,Above,Above,Above,Above,0,13
+Branxton BESS,Branxton BESS,Li-ion BESS,S_Scotland,480,8,2029,21,66.00,36.82,29.18,34,47,Branxton BESS,Above,Above,Above,Above,0,13
+Thorpe Marsh 2 (Innova),Thorpe Marsh 2,Li-ion BESS,E_Midlands,336,8.7,2033,22,65.38,12.52,52.85,34,47,Thorpe Marsh 2 (Innova),Above,Above,Above,Above,0,13
+Glenmuckloch,Glenmuckloch,PSH,S_Scotland,182,9.1,2030,23,64.06,25.51,38.54,34,49,Glenmuckloch,Above,Below,Below,Above,0,13
+Loch na Cathrach,Loch na Cathrach,PSH,N_Scotland,500,8,2030,24,63.73,25.79,37.94,35,49,Loch na Cathrach,Above,Below,Below,Above,0,13
+Neilston BESS 2,Neilston BESS 2,Li-ion BESS,S_Scotland,100,11.11,2029,25,63.72,41.91,21.81,35,47,Neilston BESS 2,Above,Above,Above,Above,0,13
+Frontier Botley,Frontier Botley,VFB/Zn,S_Wales,200,8,2030,26,63.35,17.40,45.95,35,47,Frontier Botley,Above,Above,Above,Above,0,13
+Frontier Pelham,Frontier Pelham,VFB/Zn,E_England,200,8,2030,27,62.73,17.28,45.44,35,47,Frontier Pelham,Above,Above,Above,Above,0,13
+Frontier Bramford 2,Frontier Bramford 2,VFB/Zn,E_England,200,8,2030,28,62.60,17.24,45.37,35,47,Frontier Bramford 2,Above,Above,Above,Above,0,13
+Frontier Navenby,Frontier Navenby,VFB/Zn,E_Midlands,200,8,2030,29,62.60,17.61,44.99,35,48,Frontier Navenby,Above,Above,Above,Above,0,13
+Frontier Wymondley,Frontier Wymondley,VFB/Zn,E_England,200,8,2030,30,62.36,17.15,45.21,35,48,Frontier Wymondley,Above,Above,Above,Above,0,13
+Frontier Bramford 1,Frontier Bramford 1,VFB/Zn,E_England,200,8,2030,31,62.20,16.97,45.22,35,48,Frontier Bramford 1,Above,Above,Above,Above,0,13
+Frontier Market,Frontier Market,VFB/Zn,E_England,200,8,2030,32,62.10,16.69,45.41,35,48,Frontier Market,Above,Above,Above,Above,0,13
+Frontier Astwood,Frontier Astwood,VFB/Zn,E_England,200,8,2030,33,62.08,16.86,45.21,35,48,Frontier Astwood,Above,Above,Above,Above,0,13
+Frontier Hockcliffe,Frontier Hockcliffe,VFB/Zn,E_England,200,8,2030,34,62.00,16.92,45.09,35,48,Frontier Hockcliffe,Above,Above,Above,Above,0,13
+Mossmorran,Mossmorran,Li-ion BESS,S_Scotland,200,8,2029,35,61.78,40.80,20.98,35,48,Mossmorran,Above,Above,Above,Above,0,13
+Frontier Grange Lane,Frontier Grange Lane,VFB/Zn,W_Midlands,99,8,2030,36,61.73,22.84,38.90,35,49,Frontier Grange Lane,Above,Below,Below,Above,0,13
+Exeter Storage,Exeter Storage,Li-ion BESS,SW_England,250,8,2028,37,60.78,33.60,27.18,35,48,Exeter Storage,Above,Above,Above,Above,0,13
+Thorpe Marsh 1 (Innova),Thorpe Marsh 1,Li-ion BESS,E_Midlands,354,8.7,2030,38,60.22,15.09,45.12,35,48,Thorpe Marsh 1 (Innova),Above,Above,Above,Above,0,13
+Frontier Weaver,Frontier Weaver,VFB/Zn,W_Midlands,120,8,2030,39,59.12,19.59,39.53,35,49,Frontier Weaver,Above,Below,Below,Above,0,13
+Enderby (Innova),Enderby (Innova),Li-ion BESS,E_England,310,8.64,2030,40,57.18,16.20,40.97,35,48,Enderby (Innova),Above,Above,Above,Above,0,13
+Frontier Ayr,Frontier Ayr,VFB/Zn,S_Scotland,200,8,2030,41,56.43,13.54,42.89,35,49,Frontier Ayr,Above,Below,Below,Above,0,13
+Gretna,Gretna,Li-ion BESS,S_Scotland,400,8,2029,42,55.66,35.49,20.17,35,48,Gretna,Above,Above,Above,Above,0,13
+Rayleigh BESS,Rayleigh BESS,Li-ion BESS,London,290,8,2029,43,55.45,31.23,24.22,35,48,Rayleigh BESS,Above,Above,Above,Above,0,13
+Chickerell Storage,Chickerell Storage,Li-ion BESS,SW_England,400,8,2029,44,55.38,29.52,25.86,35,48,Chickerell Storage,Above,Above,Above,Above,0,13
+Frontier Busby,Frontier Busby,VFB/Zn,S_Scotland,150,8,2030,45,54.35,10.91,43.44,35,49,Frontier Busby,Above,Below,Below,Above,0,13
+Frontier Norwich,Frontier Norwich,VFB/Zn,E_England,85,8,2031,46,52.83,10.53,42.29,35,49,Frontier Norwich,Above,Below,Below,Above,0,13
+Westport Energy Storage,Westport Energy Storage,Li-ion BESS,S_Scotland,150,10.2,2030,47,51.71,23.20,28.52,35,48,Westport Energy Storage,Above,Above,Above,Above,0,13
+Frontier Willington,Frontier Willington,VFB/Zn,W_Midlands,90,8,2030,48,50.17,6.06,44.11,35,49,Frontier Willington,Above,Below,Below,Above,0,13
+Chessington BESS,Chessington BESS,Li-ion BESS,London,240,11.17,2029,49,49.95,23.00,26.95,36,48,Chessington BESS,Above,Above,Above,Above,0,13
+Connahs,Connahs,Li-ion BESS,N_Wales,500,8,2029,50,48.99,16.33,32.66,36,48,Connahs,Above,Above,Above,Above,0,13
+LDES Barry,LDES Barry,VFB,S_Wales,50,8,2030,51,48.76,15.35,33.41,36,49,LDES Barry,Above,Below,Below,Above,0,13
+Thorpe Marsh (Fidra),Thorpe Marsh (Fidra),Li-ion BESS,E_Midlands,341,10,2030,52,48.50,17.31,31.19,36,48,Thorpe Marsh (Fidra),Above,Above,Above,Above,0,13
+Nexus 1,Nexus 1,Li-ion BESS,SW_England,1800,8.7,2030,53,48.37,14.42,33.96,36,48,Nexus 1,Above,Above,Above,Above,0,13
+Plumpton Energy Park,Plumpton Energy Park,Li-ion BESS,W_Midlands,1000,8,2030,54,48.01,11.28,36.73,36,48,Plumpton Energy Park,Above,Above,Above,Above,0,13
+Hagshaw,Hagshaw,VFB,S_Scotland,500,8,2030,55,47.84,9.70,38.14,36,49,Hagshaw,Above,Below,Below,Above,0,13
+Solomons Farm BESS,Solomons Farm BESS,Li-ion BESS,London,240,11.17,2029,56,47.21,22.89,24.31,36,48,Solomons Farm BESS,Above,Above,Above,Above,0,13
+Canner's Lane,Canner's Lane,Li-ion BESS,E_Midlands,1000,8,2030,57,46.24,12.94,33.31,36,48,Canner's Lane,Above,Above,Above,Above,0,13
+Navenby Energy Park,Navenby Energy Park,Li-ion BESS,E_Midlands,1000,8,2030,58,45.91,11.06,34.85,36,48,Navenby Energy Park,Above,Above,Above,Above,0,13
+Dalby Energy Park,Dalby Energy Storage,Li-ion BESS,E_Midlands,1000,8,2030,59,45.56,10.86,34.70,36,48,Dalby Energy Storage,Above,Above,Above,Above,0,13
+Mowbray Energy Park,Mowbray Energy Park,Li-ion BESS,NE_England,1000,8,2029,60,45.51,16.33,29.18,36,48,Mowbray Energy Park,Above,Above,Above,Above,0,13
+Hawthorn Pit,Hawthorn Pit,Li-ion BESS,NE_England,1000,8,2030,61,45.34,13.82,31.52,36,48,Hawthorn Pit,Above,Above,Above,Above,0,13
+Al Boum Photo,Al Boum Photo,Li-ion BESS,NE_England,100,11.11,2032,62,44.79,12.96,31.83,36,49,Al Boum Photo,Above,Above,Above,Above,0,13
+LDES Roosecote,LDES Roosecote,VFB,W_Midlands,50,8,2030,63,44.04,9.99,34.05,36,49,LDES Roosecote,Above,Below,Below,Above,0,13
+Swinford Energy Park,Swinford Energy Park,Li-ion BESS,E_England,1000,8,2030,64,43.41,9.57,33.84,36,49,Swinford Energy Park,Above,Above,Above,Above,0,13
+Bellmoor Energy Park,Bellmoor Energy Park,Li-ion BESS,NE_England,1000,8,2030,65,43.26,10.74,32.51,36,49,Bellmoor Energy Park,Above,Above,Above,Above,0,13
+Didcot Parkway,Didcot Parkway,Li-ion BESS,S_Wales,138,8,2029,66,43.17,24.27,18.91,36,49,Didcot Parkway,Above,Above,Above,Above,0,13
+Lapwing,Lapwing,Li-ion BESS,E_England,249.6,11.68,2030,67,42.73,17.61,25.12,36,49,Lapwing,Above,Above,Above,Above,0,13
+Middleton BESS,Middleton BESS,Li-ion BESS,W_Midlands,100,8,2029,68,42.65,20.72,21.93,36,49,Middleton BESS,Above,Above,Above,Above,0,13
+Old Rides,Old Rides,Li-ion BESS,London,1000,8,2030,69,42.55,11.32,31.24,36,49,Old Rides,Above,Above,Above,Above,0,13
+Spirebush,Spirebush,VFB,S_Scotland,100,8,2030,70,42.48,10.79,31.70,36,49,Spirebush,Above,Below,Below,Above,0,13
+Caithness BESS,Caithness BESS,Li-ion BESS,N_Scotland,456,8,2030,71,40.15,12.56,27.59,36,49,Caithness BESS,Above,Above,Above,Above,0,13
+Aberthaw Energy,Aberthaw Energy,Li-ion BESS,S_Wales,249,8,2030,72,30.51,13.41,17.09,36,49,Aberthaw Energy,Above,Above,Above,Above,0,13
+Deeside Power,Deeside Power,VFB,N_Wales,50,8,2028,73,26.05,5.23,20.82,36,49,Deeside,No Data*,No Data*,No Data,No Data,0,13

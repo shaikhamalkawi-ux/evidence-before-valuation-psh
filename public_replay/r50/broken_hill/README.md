@@ -1,0 +1,23 @@
+# Institutional decision replay — Broken Hill
+
+This is a retrospective, external-document application of the existing ECON-CERT bounds. It is not a blinded validation, an institutional trial or independent reproduction of Transgrid/EY's original cost-benefit model. The case is a long-duration-storage transfer example (advanced compressed air versus diesel refurbishment), not a pumped-hydro plant appraisal.
+
+## Replay
+
+Run `python replay.py` (Python standard library only). The three NPV inputs and seven-option ranking are in `source_inputs.json`. The separately reported decision thresholds are in `comparison_targets.json`. The script writes the derived intervals before reading the comparison targets; the analyst had already seen the official report, so this is not a blind test. It uses exact rational arithmetic, checks the endpoints analytically and by enumeration, and then checks the separately reported values for compatibility. No actual unrounded inputs are reconstructed. `joint_compatibility_witness` is a constructed example, not a claim about confidential source values. `decision_frontier.csv` is a derived grid for the stated affine model only, not new empirical data.
+
+Source: Transgrid PACR, 26 May 2022, Fig. 7.4 p.49 (web screenshot), sections 7.4 and 7.5.6; p.13 footnote 7/p.55 footnote 58. AEMO-hosted summary p.13 repeats the two funding thresholds. The original PACR binary could not be retrieved (DNS); relevant indexed text was read and Fig. 7.4 was visually checked. Other screenshot calls failed. AEMO's summary is a second host for the same source, not an independent decision. All monetary values retain the source's AUD million convention and 2021/22–2047/48 appraisal horizon. No third-party PDF images, logos, full text or confidential data are packaged. Exact-item rights remain unresolved.
+
+## What is established
+
+The full-funding weighted ranking favors option 1A(4), while the zero-funding calculation favors option 2. Both changes are robust to the declared ±0.5 million display-rounding outer enclosure. The possible weighted margin against option 2 across the funding range is [-27,17] AUD million. The weighted appraisal uses published scenario weights (52%,30%,18%); the reported low scenario favors diesel and the central scenario favors storage, so positive expected margin does not imply all-scenario preference. Within the seven core options, only 1A(4) and 2 can be the highest weighted NPV under the fixed-profile interpolation, with other option NPVs held fixed. Withdrawn or smaller alternatives and actual implementation constraints remain outside this seven-option box.
+
+Fixed timing and other assumptions give an affine funding sensitivity. The strict crossing interval is [375/14,405/14] million; the threshold for attaining 95% of option 2 is [1383/112,231/16] million. These intervals contain the reported 27.9 and 13.2 million amounts, respectively. The tolerance is Transgrid's comparison convention, not a general economic threshold. A separate contract feasibility gate remains necessary. Because the reliability requirement is mandatory, an unprofitable option is not a reason to endorse a no-service alternative.
+
+## Independent institution evidence chain
+
+The funder's 21 October 2022 announcement confirms conditional AUD45m approval. The indexed 2025–26 ARENA annual report, Table 15, printed p.107, lists the named A-CAES NSW project with AUD0 in the provided column and AUD45m in the committed column. This table has not been visually verified and no raw PDF was recovered. Treat it only as the reported accounting distinction, not a conclusion that funds will never be paid, a cash-flow history or a funding shortfall as of any later date. NSW's January 2026 intervention and its separately described complementary procurement demonstrate a changing implementation context; the project later has 1,600 MWh rather than the 1,500 MWh in the 2022 appraisal. The AEMO Services register reports discontinued PDA/LTESA awards, which are separate from the ARENA funding and the Transgrid network support agreement. Do not use these later facts to update the 2022 NPV mechanically.
+
+## Remaining verification
+
+Independent institutional documentary evidence and quantitative decision-rule compatibility are supported at this narrow scope. Independent human application of ECON-CERT, full cost-benefit replication, actual service delivery (E3), and realised value vs a matched comparator (E4) are NOT established. R50 temporal outputs, Hatta calculations, prior claims and source rights remain unchanged. No funder, operator or regulator endorsed the research.

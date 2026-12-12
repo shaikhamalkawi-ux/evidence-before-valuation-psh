@@ -1,0 +1,80 @@
+{
+  "2026-02": {
+    "status": "ACQUIRED_COMPLETE_LISTING",
+    "sources": {
+      "REGISTRY": [
+        {
+          "name": "PUBLIC_ARCHIVE#DUDETAILSUMMARY#FILE01#202602010000.zip",
+          "local_name": "2026-02_PUBLIC_ARCHIVE#DUDETAILSUMMARY#FILE01#202602010000.zip",
+          "part": 1,
+          "url": "https://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2026/MMSDM_2026_02/MMSDM_Historical_Data_SQLLoader/DATA/PUBLIC_ARCHIVE%23DUDETAILSUMMARY%23FILE01%23202602010000.zip",
+          "bytes": 352087,
+          "sha256": "ba10a7d7350502f10c41755a56dec5af1939db2e950e80cf67471cfef9bb5bdf",
+          "members": [
+            {
+              "bytes": 4867354,
+              "crc32": "b29c200f",
+              "name": "PUBLIC_ARCHIVE#DUDETAILSUMMARY#FILE01#202602010000.CSV"
+            }
+          ]
+        }
+      ],
+      "SCADA": [
+        {
+          "name": "PUBLIC_ARCHIVE#DISPATCH_UNIT_SCADA#FILE01#202602010000.zip",
+          "local_name": "2026-02_PUBLIC_ARCHIVE#DISPATCH_UNIT_SCADA#FILE01#202602010000.zip",
+          "part": 1,
+          "url": "https://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2026/MMSDM_2026_02/MMSDM_Historical_Data_SQLLoader/DATA/PUBLIC_ARCHIVE%23DISPATCH_UNIT_SCADA%23FILE01%23202602010000.zip",
+          "bytes": 30318389,
+          "sha256": "6a527bef03b0355952a78ed381c193c41c600d2dde9a475612851df7066fb778",
+          "members": [
+            {
+              "bytes": 328647780,
+              "crc32": "e71a7373",
+              "name": "PUBLIC_ARCHIVE#DISPATCH_UNIT_SCADA#FILE01#202602010000.CSV"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "2026-08": {
+    "status": "ACQUIRED_COMPLETE_LISTING",
+    "sources": {
+      "REGISTRY": [
+        {
+          "name": "PUBLIC_ARCHIVE#DUDETAILSUMMARY#FILE01#202608010000.zip",
+          "local_name": "2026-08_PUBLIC_ARCHIVE#DUDETAILSUMMARY#FILE01#202608010000.zip",
+          "part": 1,
+          "url": "https://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2026/MMSDM_2026_08/MMSDM_Historical_Data_SQLLoader/DATA/PUBLIC_ARCHIVE%23DUDETAILSUMMARY%23FILE01%23202608010000.zip",
+          "bytes": 379041,
+          "sha256": "3a8f90acf3977952f19051dfac68a1370229d709cb654754f698c41017c3d63f",
+          "members": [
+            {
+              "bytes": 5083915,
+              "crc32": "0cb3daba",
+              "name": "PUBLIC_ARCHIVE#DUDETAILSUMMARY#FILE01#202608010000.CSV"
+            }
+          ]
+        }
+      ],
+      "SCADA": [
+        {
+          "name": "PUBLIC_ARCHIVE#DISPATCH_UNIT_SCADA#FILE01#202608010000.zip",
+          "local_name": "2026-08_PUBLIC_ARCHIVE#DISPATCH_UNIT_SCADA#FILE01#202608010000.zip",
+          "part": 1,
+          "url": "https://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2026/MMSDM_2026_08/MMSDM_Historical_Data_SQLLoader/DATA/PUBLIC_ARCHIVE%23DISPATCH_UNIT_SCADA%23FILE01%23202608010000.zip",
+          "bytes": 34389258,
+          "sha256": "6655ebf6582d78e3b199648b6064a34f3c801350b5be1800cff59a25144017d5",
+          "members": [
+            {
+              "bytes": 374406484,
+              "crc32": "a7249e8f",
+              "name": "PUBLIC_ARCHIVE#DISPATCH_UNIT_SCADA#FILE01#202608010000.CSV"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

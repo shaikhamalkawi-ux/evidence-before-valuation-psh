@@ -1,0 +1,16 @@
+{
+  "scope": "synthetic finite-domain checks; no empirical results or code performance claim",
+  "seed": 20261211,
+  "counts": {
+    "event_count_feasible_margins": 1244,
+    "capped_allocation_grid": 3456,
+    "signed_summary_extrema": 400,
+    "window_prefix_extrema": 3400,
+    "signed_prefix_suffix_extrema": 400,
+    "exact_preimage_groups": 495,
+    "preimage_query_classifications": 4950,
+    "offset_identity": 53100
+  },
+  "total": 67445,
+  "status": "PASS"
+}

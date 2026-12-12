@@ -1,0 +1,17 @@
+{
+  "institution": "Transgrid",
+  "assessment": "Maintaining reliable supply to Broken Hill, PACR, 26 May 2022",
+  "url": "https://www.transgrid.com.au/media/y23izxmo/transgrid-pacr_broken-hill-supply.pdf",
+  "scope": "Published weighted net market benefits (NPV), AUD million, common 2021/22-2047/48 assessment, original source conventions. Rounding-only reconstruction, not the original market model.",
+  "weighted_full_funding": {"1A(4)": 286, "1D": 256, "1F": 156, "2": 270, "3": 231, "4": -21, "5G": 76},
+  "weighted_no_funding_storage": 244,
+  "funding_amount": 45,
+  "funding_profile": "lump sum in first construction year (section 7.5.6); assumed unchanged in affine interpolation",
+  "printed_half_width": "0.5",
+  "tolerance_ratio": "0.95",
+  "central_pair": {"1A(4)": 274, "2": 258},
+  "low_pair": {"1A(4)": 15, "2": 105},
+  "high_pair_order": "1A(4) > 2; high scenario storage NPV approximately 770; exact comparator not transcribed",
+  "source_locations": "Fig 7.4 p49 (screenshot reviewed); sec 7.4 p49 no funding; sec 7.5.6 p52 funding profile; pp46-48 central/low/high; sec 6.5 p43 horizon; p13 and p55 decision rules; source printed pages",
+  "retrieval": "Indexed official PDF text and Fig 7.4 screenshot reviewed 2026-12-08; raw PDF retrieval failed (DNS). No original PDF hash or unrounded workpapers."
+}

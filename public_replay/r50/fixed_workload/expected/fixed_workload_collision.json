@@ -1,0 +1,15 @@
+{
+  "scope": "synthetic exact integer witness for an extra proportional-share query of 3 samples; no new archive evaluation",
+  "known_queries": 747,
+  "direct_payloads_identical": true,
+  "all_known_answers_affirmative": true,
+  "direct_bytes_each": 95,
+  "extra_window_start": 0,
+  "extra_window_length": 3,
+  "contrast_x": 288,
+  "contrast_y": -288,
+  "hybrid_mode": "palette",
+  "hybrid_payloads_distinct": true,
+  "hybrid_bytes_each": 189,
+  "lossless_decoding_exact": true
+}

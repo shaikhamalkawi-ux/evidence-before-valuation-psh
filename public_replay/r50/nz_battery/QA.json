@@ -1,0 +1,6 @@
+{
+  "ratio_agreement": 10,
+  "paired_corner_checks": 20,
+  "fresh_output_byte_parity": 2,
+  "source": "public-release mirror; exact official-host equivalence not tested"
+}

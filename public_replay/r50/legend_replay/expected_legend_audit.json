@@ -1,0 +1,36 @@
+[
+  {
+    "figure": "monthly_payload",
+    "source_sha256": "d4a8b9724ef812b041b7cf8ba0325a5cbb4ffe29f1c35fb61dea3a80c7d62bce",
+    "plot_stream_sha256": "3c4ef1b70b7cada903bdea31079ed573e9fb74374fa1ef505222e96c40bde9f0",
+    "legend_stream_sha256": "f40832a766e5d1ffb96666b85b558b041f6934140b332b3b4ae27460f5147643",
+    "output_sha256": "c3301abc485cd6a68dfc1b37f0e784b557e9589c3a22243c481201f0dfe43894",
+    "original_size_pt": [
+      641.3687744140625,
+      192.1437530517578
+    ],
+    "extra_height_pt": 45,
+    "legend_scale": 1.25,
+    "old_canvas_changed_pixels": 21798,
+    "all_plot_operations_preserved": true,
+    "plot_region_equals_legend_free_reference": true,
+    "old_canvas_differences_localized_to_old_legend": true
+  },
+  {
+    "figure": "energy_envelope",
+    "source_sha256": "3efaa9af42fa6e4b23d7c1502587e051f4648df1dc2f953e1dff9838b258ab8a",
+    "plot_stream_sha256": "ec2d7c3b5889362e5149b5de8f39bd1e0a6874579f9200988af131417ba3b271",
+    "legend_stream_sha256": "2d43c6136195b673aea3b879e347c98519ab0f05ca7c46b9871ed6ba8910ba13",
+    "output_sha256": "8e03aca61bc6af57848b3a805255ebdd06acc919447f9a98ab2385f995d734d9",
+    "original_size_pt": [
+      605.2906494140625,
+      228.1437530517578
+    ],
+    "extra_height_pt": 60,
+    "legend_scale": 1.25,
+    "old_canvas_changed_pixels": 25029,
+    "all_plot_operations_preserved": true,
+    "plot_region_equals_legend_free_reference": true,
+    "old_canvas_differences_localized_to_old_legend": true
+  }
+]

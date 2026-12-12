@@ -1,0 +1,45 @@
+{
+  "source_sha256": "db9e7e997ea888cf54183a7029245bcaf78fc7b6623266d6695efe60894c40d0",
+  "source_pages": 429,
+  "extraction_paths": "PyMuPDF and Poppler; compared with visual transcription",
+  "ratio_values_agree": 10,
+  "paired_corner_checks": 20,
+  "scenarios": 5,
+  "below_one": 9,
+  "above_one": 1,
+  "onslow_higher": 4,
+  "portfolio_higher": 1,
+  "all_five_scenarios": {
+    "onslow_BCR_envelope": [
+      "0.245",
+      "1.125"
+    ],
+    "portfolio_BCR_envelope": [
+      "0.295",
+      "0.735"
+    ],
+    "gap_envelope": [
+      "-0.060",
+      "0.400"
+    ]
+  },
+  "factorial_interaction_ratio_scale": {
+    "onslow": {
+      "displayed": "0.13",
+      "lo": "0.110",
+      "hi": "0.150"
+    },
+    "portfolio": {
+      "displayed": "0.05",
+      "lo": "0.030",
+      "hi": "0.070"
+    }
+  },
+  "known_factor_decisions_on_four_rows": {
+    "discount_pct=2": "HOLD",
+    "discount_pct=5": "NO",
+    "load=base_exit": "NO",
+    "load=stays": "HOLD"
+  },
+  "scope": "Finite source scenarios; hypothetical display stress, not error estimates or forecast. No NPV ranking, unpublished data or realized value inferred."
+}

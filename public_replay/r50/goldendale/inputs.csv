@@ -1,0 +1,5 @@
+record,document,locator,capacity_MW,annual_generation_MWh,alternative_annual_USD,project_annual_USD,published_margin_USD,price_basis
+FEIS_applicant,2024-02-08 FEIS,FERC/EIS-0331F p.xxiv,1200,3561000,647033700,553693655,93340045,as reported in FEIS
+FEIS_staff,2024-02-08 FEIS,FERC/EIS-0331F p.xxiv,1200,3561000,647033700,553761921,93271779,as reported in FEIS
+License_applicant,2026-01-22 license,194 FERC 61.054 para.186 pp.62-63,1200,3561000,666191880,589958996,76232884,2025 USD
+License_conditioned,2026-01-22 license,194 FERC 61.054 para.187 p.63,1200,3561000,666191880,590029263,76162617,2025 USD

@@ -1,0 +1,130 @@
+{
+  "status": "PASS",
+  "scope": "Displayed public assessment scores and selected membership; no monetary/certified benefit or causal attribution",
+  "sources": [
+    {
+      "vintage": "june",
+      "file": "June_minded_to_7e0977bfc0f2f1151551b798d37cd987d90bc43661bd49b4e4b58537087b1d49.pdf",
+      "sha256": "7e0977bfc0f2f1151551b798d37cd987d90bc43661bd49b4e4b58537087b1d49",
+      "bytes": 1451509,
+      "pages": 113
+    },
+    {
+      "vintage": "december",
+      "file": "December_final_8704c6a570b5f18514d6a1668b2913c0632ff94d6cc96db486f90015131c67eb.pdf",
+      "sha256": "8704c6a570b5f18514d6a1668b2913c0632ff94d6cc96db486f90015131c67eb",
+      "bytes": 872164,
+      "pages": 107
+    },
+    {
+      "vintage": "impacts",
+      "file": "December_impacts_de3c4b6ce2bd0d6fe94284ee9c88e648d2aefec18416958472d1da74f44c98fe.pdf",
+      "sha256": "de3c4b6ce2bd0d6fe94284ee9c88e648d2aefec18416958472d1da74f44c98fe",
+      "bytes": 202920,
+      "pages": 16
+    }
+  ],
+  "checks": {
+    "EA_row_checks": 146,
+    "EA_cell_agreement": 1460,
+    "FA_rows_agree": 146,
+    "FA_cell_agreement": 1314,
+    "award_cells_agree": 160
+  },
+  "projects": 73,
+  "pairs": 2628,
+  "strict_pair_reversals": 28,
+  "rounding_safe_strict_reversals": 27,
+  "selection_unchanged": 16,
+  "capacity_mw": 7645,
+  "selected_score_changes": 15,
+  "selected_rank_changes": 4,
+  "assessed_FA_categories": {
+    "Above": 57,
+    "Below": 15,
+    "No Data": 1
+  },
+  "FA_category_changes": 0,
+  "results": {
+    "score": {
+      "increased": 63,
+      "decreased": 8,
+      "unchanged": 2,
+      "min": "-2.85",
+      "max": "7.58"
+    },
+    "monetised_score": {
+      "increased": 65,
+      "decreased": 6,
+      "unchanged": 2,
+      "min": "-1.36",
+      "max": "5.29"
+    },
+    "nonmonetised_score": {
+      "increased": 2,
+      "decreased": 2,
+      "unchanged": 69,
+      "min": "-3.71",
+      "max": "2.29"
+    },
+    "rank": {
+      "increased": 8,
+      "decreased": 11,
+      "unchanged": 54,
+      "min": "-8",
+      "max": "6"
+    },
+    "june": {
+      "rank_only": {
+        "overlap": 13,
+        "capacity_mw": "7825",
+        "extra": [
+          "Hunterston",
+          "Killingholme 1",
+          "Kincardine"
+        ],
+        "missed": [
+          "Frontier Legacy",
+          "Springwell",
+          "Thornton BESS 2"
+        ]
+      },
+      "rank_plus_hard_FA": {
+        "overlap": 15,
+        "capacity_mw": "7725",
+        "extra": [
+          "Kincardine"
+        ],
+        "missed": [
+          "Frontier Legacy"
+        ]
+      }
+    },
+    "december": {
+      "rank_only": {
+        "overlap": 13,
+        "capacity_mw": "7505",
+        "extra": [
+          "Hunterston",
+          "Killingholme 1",
+          "Kincardine"
+        ],
+        "missed": [
+          "Drakelow (Innova)",
+          "Springwell",
+          "Thornton BESS 2"
+        ]
+      },
+      "rank_plus_hard_FA": {
+        "overlap": 15,
+        "capacity_mw": "7725",
+        "extra": [
+          "Kincardine"
+        ],
+        "missed": [
+          "Frontier Legacy"
+        ]
+      }
+    }
+  }
+}

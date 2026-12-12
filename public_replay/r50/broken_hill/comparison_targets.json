@@ -1,0 +1,8 @@
+{
+ "source": "Transgrid 26 May 2022 PACR, footnotes 7 and 58, printed pp13 and 55; AEMO-hosted summary p13 corroborates same document",
+ "reported_full_funding_winner": "1A(4)",
+ "reported_no_funding_winner": "2",
+ "reported_sufficient_funding_5pct": "13.2",
+ "reported_equal_benefit_funding": "27.9",
+ "comparison_precision": "AUD million; thresholds printed to 0.1 million. These targets are not used by the interval derivation. This is retrospective, not blind validation."
+}

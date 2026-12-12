@@ -1,0 +1,38 @@
+{
+  "2026-02": {
+    "days": 840,
+    "direct_bytes": 56394,
+    "old_bytes": 111948,
+    "old_resolved": 440198,
+    "zero_days": 249,
+    "undefined": 186003,
+    "positive_days": 591,
+    "defined": 441477,
+    "affirmative": 200845,
+    "ordered_payload_sha256": "05d31e78a235ebf116f0c01b6c73689042fb0c42c8e42b125e9f0fff412ea59f"
+  },
+  "2026-08": {
+    "days": 930,
+    "direct_bytes": 60808,
+    "old_bytes": 120686,
+    "old_resolved": 474680,
+    "zero_days": 293,
+    "undefined": 218871,
+    "positive_days": 637,
+    "defined": 475839,
+    "affirmative": 214899,
+    "ordered_payload_sha256": "f722cd459a8790333f17c25518f5f03c371132a21ed78b6214486061b4de0ffa"
+  },
+  "pooled": {
+    "days": 1770,
+    "direct_bytes": 117202,
+    "old_bytes": 232634,
+    "old_resolved": 914878,
+    "zero_days": 542,
+    "undefined": 404874,
+    "positive_days": 1228,
+    "defined": 917316,
+    "affirmative": 415744
+  },
+  "scope": "Trusted source computes all 747 known predicates; one tag plus 94 bytes on a positive day. No independent verification from returned bits alone, no guarantee for other queries, no proof of minimum bit length or measured cost. Post-hoc comparator, not a modification of frozen tests."
+}

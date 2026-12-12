@@ -1,0 +1,15 @@
+{
+  "pilot_package_sha256": "a4f953ce6ee782de0d7744dce7a1436eda3c300d9721100fb520680c3d2592b7",
+  "R49_package_sha256": "5298a5666125b8c167cf04dcf69412f961ad715c40da002756a0614be7d3f381",
+  "source_files": {
+    "offset_pilot.py": "db2ea13c9bcdb176f85fa02ca0d9e36b4cebc4b07c090b489ebf23dae83ed2a2",
+    "offset_fiber.py": "b30479f54e8a1b05d81e23ce11ae5373058e15cabe0685d35d2866dc6cb77d8e",
+    "extend.py": "ac2887f5f18b251941e1a27a6c4335e99fc8a700ea07a7ad75485fd6d2cacc46",
+    "verify_offset.py": "a840c3ceeca7f0897295f4a51446c44f6a283eed3da5c7893420da301822ba7f",
+    "frozen_engine.py": "5979a6eb6fc47e3eb40fe13f661c4153786989850295808e2f5e3a26e9ad8dde",
+    "verify.py": "1b137aa5cb56dacb904844506c21c4a4cd92e0ed933477774e0f803141b16fee",
+    "cohort.csv": "ff083582f795042ba1182e733e13803ea66543b7f55aaf03c171c168fa8904b1",
+    "HOLDOUT_PROTOCOL.md": "66a95adbae9c2ddbf72277657e2b7aabc93546e5bb88ce13bc62425d70128664"
+  },
+  "scope": "Freeze 30 identifiers, Feb/Aug 2026 only, exact code excerpts with separate driver. Do not optimize or retune based on holdout results."
+}

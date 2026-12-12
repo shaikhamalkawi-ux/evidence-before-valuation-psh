@@ -1,0 +1,1 @@
+Create empty main/ and supp/figures/ directories beside audit/. Install numpy, matplotlib and pymupdf. Run python audit/redraw_two_figures.py. This renders two figures from retained figure input values; it does not rerun scientific analysis. Original evidence and Visual_Replay.zip are unchanged.

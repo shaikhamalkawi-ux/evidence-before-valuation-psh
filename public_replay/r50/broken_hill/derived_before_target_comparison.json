@@ -1,0 +1,57 @@
+{
+  "scope": "exact rounding-box replay conditional on unchanged first-year funding profile and 2022 assessment model; no new field observation",
+  "thresholds": [
+    {
+      "rule": "strict_preference",
+      "ratio": "1",
+      "central": "195/7",
+      "lower": "375/14",
+      "upper": "405/14",
+      "central_decimal": 27.857142857142858,
+      "lower_decimal": 26.785714285714285,
+      "upper_decimal": 28.928571428571427
+    },
+    {
+      "rule": "within_five_percent",
+      "ratio": "19/20",
+      "central": "375/28",
+      "lower": "1383/112",
+      "upper": "231/16",
+      "central_decimal": 13.392857142857142,
+      "lower_decimal": 12.348214285714286,
+      "upper_decimal": 14.4375
+    }
+  ],
+  "rankings": [
+    {
+      "funding": "full",
+      "winner": "1A(4)",
+      "strongest_rival": "2",
+      "lower_gap": 15.0,
+      "upper_gap": 17.0
+    },
+    {
+      "funding": "none",
+      "winner": "2",
+      "strongest_rival": "1D",
+      "lower_gap": 13.0,
+      "upper_gap": 15.0
+    }
+  ],
+  "unknown_funding_margin_A_minus_B": [
+    -27.0,
+    17.0
+  ],
+  "full_margin": [
+    15.0,
+    17.0
+  ],
+  "no_funding_margin": [
+    -27.0,
+    -25.0
+  ],
+  "possible_top_options": [
+    "1A(4)",
+    "2"
+  ]
+}

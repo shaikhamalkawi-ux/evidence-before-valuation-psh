@@ -1,0 +1,6 @@
+case,discount_pct,load,onslow,portfolio,pdf_page,printed_page,onslow_lo,onslow_hi,portfolio_lo,portfolio_hi,gap,gap_lo,gap_hi,onslow_positive,portfolio_positive,onslow_higher
+base_5,5,base_exit,0.42,0.40,113,108,0.415,0.425,0.395,0.405,0.02,0.010,0.030,NO,NO,YES
+rate_2,2,base_exit,0.75,0.54,114,109,0.745,0.755,0.535,0.545,0.21,0.200,0.220,NO,NO,YES
+rate_8,8,base_exit,0.25,0.30,114,109,0.245,0.255,0.295,0.305,-0.05,-0.060,-0.040,NO,NO,NO
+nzas_stays_5,5,stays,0.66,0.54,13,8,0.655,0.665,0.535,0.545,0.12,0.110,0.130,NO,NO,YES
+nzas_stays_2,2,stays,1.12,0.73,13,8,1.115,1.125,0.725,0.735,0.39,0.380,0.400,YES,NO,YES
