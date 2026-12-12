@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "unresolved_rechecked": 1170,
+  "counts": {
+    "AMBIGUOUS": 1170
+  },
+  "lp_calls": 59,
+  "by_method": {
+    "prefix_construction": 1128,
+    "unanchored_LP": 33,
+    "anchored_minmax": 4,
+    "anchored_reverse": 3,
+    "anchored_forward": 2
+  },
+  "ambiguous_identifiers": 24,
+  "ambiguous_unit_days": 405,
+  "scope": "Exact full new payload witness or integer-relaxation certificate. Not a proof for unclassified cases. No alteration of pilot decoder results; separate stronger fiber adjudication."
+}

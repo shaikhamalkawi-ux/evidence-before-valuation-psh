@@ -1,0 +1,7 @@
+scope,units,positive_units,positive_days,nonconstant_days,defined,constant_proven,nonconstant_proven,nonconstant_witness_units,nonconstant_witness_days,nonconstant_proven_pct,baseline_resolved,hybrid_resolved,pla_resolved,gain,hybrid_unresolved,hybrid_proven,bytes,exact_positive_days,exact_rle_days,exact_palette_days
+all,30,29,646,626,482562,14940,2981,27,423,0.6374807,464640,479588,461879,14948,2974,2084,122378,44,24,20
+positive_nonconstant,29,29,626,626,467622,0,2981,27,423,0.6374807,464640,464648,446939,8,2974,2084,118314,24,24,0
+positive_constant,1,1,20,0,14940,14940,0,0,0,,0,14940,14940,14940,0,0,3780,20,0,20
+without_BRAEMAR5,29,28,615,615,459405,0,2977,26,420,0.6480121,456427,456435,438728,8,2970,2080,116519,24,24,0
+without_BARRON-1,29,28,615,595,459405,14940,1451,26,398,0.3264599,443014,457962,441068,14948,1443,1413,116519,44,24,20
+without_both,28,27,584,584,436248,0,1447,25,395,0.33169207,434801,434809,417917,8,1439,1409,110660,24,24,0

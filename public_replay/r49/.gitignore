@@ -1,0 +1,8 @@
+**/__pycache__/
+original/inputs/
+original/results/
+original/release/
+original/R47R1_SHA256SUMS.txt
+**/Private_QA/
+**/*_PRIVATE.csv
+**/*_PRIVATE.json

@@ -1,0 +1,24 @@
+{
+  "code_archive_sha256": "31c5623782f77eaa36a159d8ec9e5ed999bc188f29b93613b846f0b99ce7f9e7",
+  "pilot_archive_sha256": "a4f953ce6ee782de0d7744dce7a1436eda3c300d9721100fb520680c3d2592b7",
+  "scientific_parent_R49_sha256": "5298a5666125b8c167cf04dcf69412f961ad715c40da002756a0614be7d3f381",
+  "pilot_retained_members": [
+    "ENVIRONMENT.json",
+    "QA.json",
+    "independent_offset_QA.json",
+    "offset_QA.json",
+    "offset_fiber_QA.json",
+    "scope_summary.csv",
+    "strata_summary.csv",
+    "unit_summary.csv",
+    "leave_one_identifier_out.csv",
+    "offset_scope_summary.csv",
+    "offset_unit_summary.csv",
+    "offset_fiber_unit_summary.csv",
+    "analyze.py",
+    "offset_pilot.py",
+    "offset_fiber.py",
+    "verify_offset.py"
+  ],
+  "scope": "Public code and aggregate derived results only. Original Python scripts retained verbatim; README and local input-packaging helper added. Full raw-source replay not repeated."
+}

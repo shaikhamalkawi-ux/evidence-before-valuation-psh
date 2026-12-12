@@ -11,6 +11,10 @@
 
 Install/use the individual reproduction kits according to their READMEs. The exact upstream inputs must be acquired separately under their provider terms. Private ledgers and drafts are excluded. No scientific or institutional acceptance is implied. The historical public release below remains preserved.
 
+## January development lineage — R49
+
+[January 2026 original code, exact-payload witness extension and retrospective offset-invariant pilot](public_replay/r49/README.md): 482,562 defined queries, 17,921 necessary abstentions for the original cumulative encoder (one additional stronger sign certificate), and 1,170 necessary abstentions after the final retrospective pilot. Original Python scripts, source hashes, retained aggregate results and a local input-packaging helper are included. January development is not the frozen later-month transfer; private row-level ledgers and source archives are excluded.
+
 ## Earlier public methods update — 6 December 2026
 
 - **[ECON-CERT application — browser demonstrator](docs/index.html)** (download raw HTML and open locally; no login or server required).
