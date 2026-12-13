@@ -1,0 +1,6 @@
+# Application title-only update — 13 December 2026
+
+Both current Explorer HTML builds display the exact research manuscript title: **Evidence sufficiency and economic decision bounds for pumped-storage hydropower**. The browser title and visible H1 are the only HTML changes. No personal name is displayed in the application branding; existing repository destinations and attribution remain intact. All script blocks and embedded workbooks are unchanged. Previous full functional QA applies to the exact historical files at commit 0f708c670a20dfed5a06ab1881fdbc9ec9a88e7e, and remains preserved. The primary updated HTML was loaded in an offline Chromium content fixture with no page errors, the correct title and no personal-name display; desktop (1280px) and mobile (375px) had no horizontal overflow. The alternate offline build received the identical two title replacements; its scripts were compared but its new rendered layout was not separately browser-tested in this update. No numerical or scientific changes.
+
+- `docs/index.html`: SHA-256 `c0a3e16048d497cbc15af9e79dab0561959c6c7c801cf0adf8ac785c79612f29`
+- `docs/explorer-v040-offline/index.html`: SHA-256 `a8ee11600236457dde7a35b06e1a2cb66b31cd651e0e2e09a773ad221c93f534`
